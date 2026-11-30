@@ -13557,6 +13557,32 @@ Today's low: $0.01565
 
 Data: Coinalyze
 Information, not advice."
+"2026-11-29 00:04","WLFI","followup","watchlist","no","0.016393","0.016282","0.016884","0.015088","📉 WLFI down another 2.5% since the alert at 23:19 UTC, now $0.01639
+(-6.5% since the move started at $0.01753)
+
+- Open positions on Hyperliquid down 1.1% since 23:19 UTC (positions closing)
+
+Information, not advice."
+"2026-11-29 00:29","WLFI","followup","watchlist","no","0.016013","0.017003","0.016726",,"📉 WLFI down another 2.3% since the follow-up at 00:04 UTC, now $0.01601
+(-8.6% since the move started at $0.01753)
+
+- Sellers outpaced buyers on Hyperliquid by $166.1K since 00:04 UTC
+- Open positions on Hyperliquid up 1.6% since 00:04 UTC (new positions opening)
+
+Information, not advice."
+"2026-11-29 00:40","WLFI","update","watchlist","no","0.015669","0.017338","0.016718",,"📉 WLFI down another 2.1% since the follow-up at 00:29 UTC, now $0.01567
+(-10.6% since the move started at $0.01753)
+
+- Sellers outpaced buyers on Hyperliquid by $149.3K since 00:29 UTC
+- Open positions on Hyperliquid up 6.3% since 00:29 UTC (new positions opening)
+
+Information, not advice."
+"2026-11-29 00:41","WLFI","followup","watchlist","no","0.015312","0.017404","0.016669",,"📉 WLFI down another 2.3% since the alert at 00:40 UTC, now $0.01531
+(-12.6% since the move started at $0.01753)
+
+- Sellers outpaced buyers on Hyperliquid by $104.2K since 00:40 UTC
+
+Information, not advice."
 "2026-11-29 08:22","BTC","update","channel","no","58760.5","58765","58908",,"📉 BTC -1.4% in 52 min, now $58,761
 
 WHAT'S HAPPENING
@@ -13620,7 +13646,7 @@ Today's high: $1,666
 
 Data: Coinalyze
 Information, not advice."
-"2026-11-29 20:20","ETH","followup","channel","no","1661.85","1654.5",,,"↩️ ETH has given back 64% of its rise ($1,652 → $1,679), now $1,662
+"2026-11-29 20:20","ETH","followup","channel","no","1661.85","1654.5","1660.2",,"↩️ ETH has given back 64% of its rise ($1,652 → $1,679), now $1,662
 
 LEVELS
 Move started: $1,652
@@ -13650,4 +13676,31 @@ LEVELS
 Move started: $1,666
 Today's low: $1,603
 
+Information, not advice."
+"2026-11-29 23:31","BTC","followup","channel","no","59727",,,,"↩️ BTC has given back 60% of its drop ($60,334 → $58,801), now $59,727
+
+LEVELS
+Move started: $60,334
+Lowest in the move: $58,801
+
+Information, not advice."
+"2026-11-29 23:31","ETH","followup","channel","no","1651.1",,,,"↩️ ETH has given back 67% of its drop ($1,666 → $1,621), now $1,651
+
+LEVELS
+Move started: $1,666
+Lowest in the move: $1,621
+
+Information, not advice."
+"2026-11-29 23:39","BTC","update","channel","yes","59890.5",,,,"📈 BTC +1.9% in 32 min, now $59,891
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $119.8M in 32 min
+- Open positions up 1.0% on Hyperliquid during the move, down 0.7% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $58,762
+Today's high: $61,072
+
+Data: Coinalyze
 Information, not advice."
