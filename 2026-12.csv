@@ -432,28 +432,71 @@ Today's low: $59,248
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-01 15:27","BTC","followup","channel","no","60959.5","60716","60742",,"↩️ BTC has given back 61% of its drop ($61,298 → $60,432), now $60,960
+"2026-12-01 15:27","BTC","followup","channel","no","60959.5","60716","60742","59477","↩️ BTC has given back 61% of its drop ($61,298 → $60,432), now $60,960
 
 LEVELS
 Move started: $61,298
 Lowest in the move: $60,432
 
 Information, not advice."
-"2026-12-01 15:31","TRUMP","followup","watchlist","no","0.93171","1.0684","0.87589",,"📈 TRUMP up another 7.3% since the follow-up at 14:51 UTC, now $0.9317
+"2026-12-01 15:31","TRUMP","followup","watchlist","no","0.93171","1.0684","0.87589","0.78557","📈 TRUMP up another 7.3% since the follow-up at 14:51 UTC, now $0.9317
 (+18.0% since the move started at $0.7893)
 
 - Open positions on Hyperliquid up 5.0% since 14:51 UTC (new positions opening)
 
 Information, not advice."
-"2026-12-01 15:33","WLFI","followup","watchlist","no","0.01523","0.016394","0.014574",,"📈 WLFI up another 5.7% since the alert at 14:37 UTC, now $0.01523
+"2026-12-01 15:33","WLFI","followup","watchlist","no","0.01523","0.016394","0.014574","0.013062","📈 WLFI up another 5.7% since the alert at 14:37 UTC, now $0.01523
 (+12.0% since the move started at $0.01360)
 
 Information, not advice."
-"2026-12-01 15:33","TRUMP","update","watchlist","no","0.96271","1.0668","0.87413",,"📈 TRUMP up another 3.3% since the follow-up at 15:31 UTC, now $0.9627
+"2026-12-01 15:33","TRUMP","update","watchlist","no","0.96271","1.0668","0.87413","0.78388","📈 TRUMP up another 3.3% since the follow-up at 15:31 UTC, now $0.9627
 (+22.0% since the move started at $0.7893)
 
 - Buyers outpaced sellers on Hyperliquid by $279.3K since 15:31 UTC
 - Open positions on Hyperliquid down 1.2% since 15:31 UTC (positions closing)
+
+Information, not advice."
+"2026-12-01 15:49","TRUMP","followup","watchlist","no","1.00965","1.0207","0.87033","0.78718","📈 TRUMP up another 4.9% since the alert at 15:33 UTC, now $1.010
+(+27.9% since the move started at $0.7893)
+
+- Sellers outpaced buyers on Hyperliquid by $290.9K since 15:33 UTC
+- Open positions on Hyperliquid up 0.9% since 15:33 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-01 16:02","WLFI","followup","watchlist","no","0.016106","0.015008","0.014384","0.013031","📈 WLFI up another 5.8% since the follow-up at 15:33 UTC, now $0.01611
+(+18.4% since the move started at $0.01360)
+
+- Buyers outpaced sellers on Hyperliquid by $1.1M since 15:33 UTC
+- Open positions on Hyperliquid up 22.7% since 15:33 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-01 16:04","TRUMP","followup","watchlist","no","1.0592","0.93923","0.8652","0.78068","📈 TRUMP up another 4.9% since the follow-up at 15:49 UTC, now $1.059
+(+34.2% since the move started at $0.7893)
+
+- Buyers outpaced sellers on Hyperliquid by $1.8M since 15:49 UTC
+- Open positions on Hyperliquid up 10.5% since 15:49 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-01 16:33","TRUMP","extra","watchlist","no","1.06665","0.92387","0.85773",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 TRUMP -3.3% in 2 min, now $1.067
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $378.9K in 2 min
+- Open positions down 3.0% on Hyperliquid during the move, up 10.0% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $1.104
+Today's low: $0.7347
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-01 16:42","TRUMP","update","watchlist","no","1.09835","0.9362","0.85563",,"📈 TRUMP up another 3.7% since the follow-up at 16:04 UTC, now $1.098
+(+39.2% since the move started at $0.7893)
+
+- Sellers outpaced buyers on Hyperliquid by $180.1K since 16:04 UTC
+- Open positions on Hyperliquid up 3.4% since 16:04 UTC (new positions opening)
 
 Information, not advice."
 "2026-12-01 18:14","BTC","funding","channel","no","60340","60790","60307",,"💸 BTC funding on Hyperliquid at its lowest in 30 days (-0.0024% per hour)
@@ -523,4 +566,18 @@ Move started: $60,021
 Today's low: $59,510
 
 Data: Coinalyze
+Information, not advice."
+"2026-12-02 14:51","BTC","followup","channel","no","59729.5","59486",,,"↩️ BTC has given back 64% of its drop ($60,021 → $59,221), now $59,730
+
+LEVELS
+Move started: $60,021
+Lowest in the move: $59,221
+
+Information, not advice."
+"2026-12-02 14:52","ETH","followup","channel","no","1675.75","1662.5",,,"↩️ ETH has given back 65% of its drop ($1,685 → $1,658), now $1,676
+
+LEVELS
+Move started: $1,685
+Lowest in the move: $1,658
+
 Information, not advice."
