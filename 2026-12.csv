@@ -254,7 +254,7 @@ Today's high: $24.60
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-01 03:31","kPEPE","update","watchlist","no","0.003795","0.003853","0.003667",,"📈 kPEPE +4.3% in 57 min, now $0.003795
+"2026-12-01 03:31","kPEPE","update","watchlist","no","0.003795","0.003853","0.003667","0.003413","📈 kPEPE +4.3% in 57 min, now $0.003795
 
 WHAT'S HAPPENING
 - Price broke above today's high ($0.003654)
@@ -265,6 +265,31 @@ Price rose while open positions fell (positions closing). Buyers outpaced seller
 LEVELS
 Move started: $0.003640
 Today's high: $0.003654
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-01 04:02","NEAR","followup","watchlist","no","3.3426","3.2932","3.2768","3.1042","📈 NEAR up another 4.2% since the alert at 02:19 UTC, now $3.343
+(+8.6% since the move started at $3.079)
+
+- Open positions on Hyperliquid up 1.0% since 02:19 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-01 04:20","WLFI","followup","watchlist","no","0.014358","0.013939","0.013406","0.014767","↩️ WLFI has given back 61% of its rise ($0.01366 → $0.01544), now $0.01436
+
+LEVELS
+Move started: $0.01366
+Highest in the move: $0.01544
+
+Information, not advice."
+"2026-12-01 04:21","WLFI","update","watchlist","no","0.01429","0.013925","0.013362","0.014767","📉 WLFI -7.0% in 59 min, now $0.01429
+
+WHAT'S HAPPENING
+- Open positions down 2.0% on Hyperliquid during the move, down 0.4% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Buying vs selling isn't clear (Tell missed part of the move).
+
+LEVELS
+Move started: $0.01537
+Today's low: $0.01242
 
 Data: Coinalyze
 Information, not advice."
