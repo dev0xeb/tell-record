@@ -841,7 +841,7 @@ Move started: $0.0005410
 Highest in the move: $0.0005740
 
 Information, not advice."
-"2026-12-02 18:44","MEME","followup","watchlist","no","0.000531","0.00052","0.00055",,"📉 MEME down another 3.3% since the alert at 18:43 UTC, now $0.0005310
+"2026-12-02 18:44","MEME","followup","watchlist","no","0.000531","0.00052","0.00055","0.000447","📉 MEME down another 3.3% since the alert at 18:43 UTC, now $0.0005310
 (-7.8% since the move started at $0.0005760)
 
 - Buyers outpaced sellers on Hyperliquid by $7.5K since 18:43 UTC
@@ -1208,7 +1208,7 @@ Information, not advice."
 - Open positions on Hyperliquid up 14.4% since 13:04 UTC (new positions opening)
 
 Information, not advice."
-"2026-12-03 14:44","BTC","update","channel","yes","52707.5","54416",,,"📉 BTC -2.1% in 9 min, now $52,708
+"2026-12-03 14:44","BTC","update","channel","yes","52707.5","54416","52226",,"📉 BTC -2.1% in 9 min, now $52,708
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $185.1M in 9 min
@@ -1221,7 +1221,7 @@ Today's low: $50,823
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 14:45","ETH","update","channel","yes","1561.3","1602.5",,,"📉 ETH -1.6% in 6 min, now $1,561
+"2026-12-03 14:45","ETH","update","channel","yes","1561.3","1602.5","1583.4",,"📉 ETH -1.6% in 6 min, now $1,561
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $3.6M in 6 min
@@ -1234,21 +1234,21 @@ Today's low: $1,480
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 15:15","ETH","followup","channel","no","1590.95","1614.6",,,"↩️ ETH is back above where the move started ($1,587), now $1,591
+"2026-12-03 15:15","ETH","followup","channel","no","1590.95","1614.6","1576.8",,"↩️ ETH is back above where the move started ($1,587), now $1,591
 
 LEVELS
 Move started: $1,587
 Lowest in the move: $1,554
 
 Information, not advice."
-"2026-12-03 15:17","BTC","followup","channel","no","53344.5","54607",,,"↩️ BTC has given back 70% of its drop ($53,825 → $52,202), now $53,345
+"2026-12-03 15:17","BTC","followup","channel","no","53344.5","54607","51621",,"↩️ BTC has given back 70% of its drop ($53,825 → $52,202), now $53,345
 
 LEVELS
 Move started: $53,825
 Lowest in the move: $52,202
 
 Information, not advice."
-"2026-12-03 15:18","BTC","update","channel","yes","53613.5","54433",,,"📈 BTC +2.7% in 32 min, now $53,614
+"2026-12-03 15:18","BTC","update","channel","yes","53613.5","54433","51657",,"📈 BTC +2.7% in 32 min, now $53,614
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $121.9M in 32 min
@@ -1262,7 +1262,7 @@ Today's high: $59,627
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 15:18","ETH","update","channel","yes","1602.35","1617.9",,,"📈 ETH +3.1% in 30 min, now $1,602
+"2026-12-03 15:18","ETH","update","channel","yes","1602.35","1617.9","1576.7",,"📈 ETH +3.1% in 30 min, now $1,602
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $19.7M in 30 min
@@ -1280,7 +1280,7 @@ Information, not advice."
 - Open positions on Hyperliquid up 3.1% since 15:18 UTC (new positions opening)
 
 Information, not advice."
-"2026-12-03 17:32","BTC","update","channel","yes","53403.5",,,,"📉 BTC -2.1% in 49 min, now $53,404
+"2026-12-03 17:32","BTC","update","channel","yes","53403.5","51887",,,"📉 BTC -2.1% in 49 min, now $53,404
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $116.9M in 49 min
@@ -1291,6 +1291,34 @@ Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
 LEVELS
 Move started: $54,548
 Today's low: $50,823
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-03 18:11","BTC","followup","channel","no","52282.5","51738",,,"📉 BTC down another 2.1% since the alert at 17:32 UTC, now $52,283
+(-4.2% since the move started at $54,548)
+
+- Sellers outpaced buyers on Hyperliquid by $59.6M since 17:32 UTC
+- Open positions on Hyperliquid down 3.0% since 17:32 UTC (positions closing)
+
+Information, not advice."
+"2026-12-03 18:18","ETH","followup","channel","no","1580.65","1576.7",,,"↩️ ETH has given back 62% of its rise ($1,554 → $1,624), now $1,581
+
+LEVELS
+Move started: $1,554
+Highest in the move: $1,624
+
+Information, not advice."
+"2026-12-03 18:18","ETH","update","channel","yes","1578.05","1576.7",,,"📉 ETH -2.4% in 60 min, now $1,578
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $28.4M in 60 min
+- Open positions up 1.2% on Hyperliquid during the move, down 0.4% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+- About $750K of ETH longs were liquidated on OKX in the last 60 min
+Price fell while open positions rose (new positions opening). Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $1,616
+Today's low: $1,480
 
 Data: Coinalyze
 Information, not advice."
