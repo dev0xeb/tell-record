@@ -777,14 +777,14 @@ Today's low: $59,510
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-02 14:51","BTC","followup","channel","no","59729.5","59486","59445",,"↩️ BTC has given back 64% of its drop ($60,021 → $59,221), now $59,730
+"2026-12-02 14:51","BTC","followup","channel","no","59729.5","59486","59445","52384","↩️ BTC has given back 64% of its drop ($60,021 → $59,221), now $59,730
 
 LEVELS
 Move started: $60,021
 Lowest in the move: $59,221
 
 Information, not advice."
-"2026-12-02 14:52","ETH","followup","channel","no","1675.75","1662.5","1665.7",,"↩️ ETH has given back 65% of its drop ($1,685 → $1,658), now $1,676
+"2026-12-02 14:52","ETH","followup","channel","no","1675.75","1662.5","1665.7","1565.9","↩️ ETH has given back 65% of its drop ($1,685 → $1,658), now $1,676
 
 LEVELS
 Move started: $1,685
@@ -1047,7 +1047,7 @@ Today's high: $1,671
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 10:45","BTC","followup","channel","no","52814","52911",,,"↩️ BTC has given back 61% of its rise ($52,075 → $53,980), now $52,814
+"2026-12-03 10:45","BTC","followup","channel","no","52814","52911","52802",,"↩️ BTC has given back 61% of its rise ($52,075 → $53,980), now $52,814
 
 LEVELS
 Move started: $52,075
@@ -1149,6 +1149,31 @@ Price and open positions both rose. Buying and selling were about even across By
 LEVELS
 Move started: $1,481
 Today's high: $1,671
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-03 14:02","ETH","followup","channel","no","1560.8","1566.6",,,"📈 ETH up another 2.3% since the alert at 13:04 UTC, now $1,561
+(+5.4% since the move started at $1,481)
+
+- Open positions on Hyperliquid up 2.9% since 13:04 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-03 14:02","BTC","followup","channel","no","52885.5","52742",,,"📈 BTC up another 2.0% since the alert at 13:04 UTC, now $52,886
+(+4.0% since the move started at $50,836)
+
+- Open positions on Hyperliquid up 14.4% since 13:04 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-03 14:44","BTC","update","channel","yes","52707.5",,,,"📉 BTC -2.1% in 9 min, now $52,708
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $185.1M in 9 min
+- Open positions down 4.3% on Hyperliquid during the move, up 3.7% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $53,825
+Today's low: $50,823
 
 Data: Coinalyze
 Information, not advice."
