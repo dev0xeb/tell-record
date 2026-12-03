@@ -724,7 +724,7 @@ Today's low: $0.8119
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-02 08:00","ETH","update","channel","yes","1686.3","1678.8","1681.3",,"📈 ETH +1.5% in 50 min, now $1,686
+"2026-12-02 08:00","ETH","update","channel","yes","1686.3","1678.8","1681.3","1577.5","📈 ETH +1.5% in 50 min, now $1,686
 
 WHAT'S HAPPENING
 - Price broke above today's high ($1,677)
@@ -873,7 +873,7 @@ Information, not advice."
 (shorts pay longs; the lowest rate in 30 days)
 
 Information, not advice."
-"2026-12-03 06:23","ETH","update","channel","yes","1604.35","1582.8",,,"📈 ETH +2.3% in 6 min, now $1,604
+"2026-12-03 06:23","ETH","update","channel","yes","1604.35","1577.7",,,"📈 ETH +2.3% in 6 min, now $1,604
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $55.7M in 6 min
@@ -886,7 +886,7 @@ Today's high: $1,671
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 06:23","BTC","update","channel","yes","57289.5","56376",,,"📈 BTC +2.1% in 6 min, now $57,290
+"2026-12-03 06:23","BTC","update","channel","yes","57289.5","56210",,,"📈 BTC +2.1% in 6 min, now $57,290
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $137.1M in 6 min
@@ -896,4 +896,38 @@ LEVELS
 Move started: $56,087
 Today's high: $59,627
 
+Information, not advice."
+"2026-12-03 07:03","BTC","followup","channel","no","56684.5","56122",,,"↩️ BTC has given back 61% of its rise ($56,087 → $57,614), now $56,685
+
+LEVELS
+Move started: $56,087
+Highest in the move: $57,614
+
+Information, not advice."
+"2026-12-03 07:22","BTC","update","channel","yes","56166.5","56416",,,"📉 BTC -2.5% in 44 min, now $56,167
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $199.9M in 44 min
+- About $2.5M of BTC longs were liquidated on Bybit in the last 44 min
+Price fell; open positions barely changed. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $57,614
+Today's low: $56,034
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-03 07:23","ETH","update","channel","yes","1581.15","1584.8",,,"📉 ETH -1.7% in 46 min, now $1,581
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $18.4M in 46 min
+- Open positions down 1.4% on Hyperliquid during the move, up 3.0% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $1.1M of ETH longs were liquidated in the last 46 min (OKX $569K, Bybit $534K)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $1,609
+Today's low: $1,568
+
+Data: Coinalyze
 Information, not advice."
