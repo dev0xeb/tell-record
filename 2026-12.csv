@@ -1047,7 +1047,7 @@ Information, not advice."
 - Open positions on Hyperliquid down 1.4% since 00:11 UTC (positions closing)
 
 Information, not advice."
-"2026-12-03 00:24","MEME","followup","watchlist","no","0.000555","0.000539","0.000569","0.000451","📉 MEME down another 3.3% since the alert at 00:15 UTC, now $0.0005550
+"2026-12-03 00:24","MEME","followup","watchlist","no","0.000555","0.000539","0.000569","0.000462","📉 MEME down another 3.3% since the alert at 00:15 UTC, now $0.0005550
 (-7.2% since the move started at $0.0005980)
 
 - Sellers outpaced buyers on Hyperliquid by $33.7K since 00:15 UTC
@@ -1561,7 +1561,7 @@ Information, not advice."
 - Open positions on Hyperliquid up 8.7% since 20:10 UTC (new positions opening)
 
 Information, not advice."
-"2026-12-03 20:21","BTC","update","channel","yes","52391.5","53810","52640",,"📉 BTC -2.1% in 7 min, now $52,392
+"2026-12-03 20:21","BTC","update","channel","yes","52391.5","53810","52745",,"📉 BTC -2.1% in 7 min, now $52,392
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $39.6M in 7 min
@@ -1574,7 +1574,7 @@ Today's low: $50,823
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 21:00","BTC","update","channel","yes","52788.5","53744",,,"📈 BTC +3.2% in 53 min, now $52,789
+"2026-12-03 21:00","BTC","update","channel","yes","52788.5","53744","52859",,"📈 BTC +3.2% in 53 min, now $52,789
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $50.9M in 53 min
@@ -1588,7 +1588,7 @@ Today's high: $59,627
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 21:02","BTC","update","channel","yes","52377.5","53906",,,"📉 BTC -2.1% in 48 min, now $52,378
+"2026-12-03 21:02","BTC","update","channel","yes","52377.5","53906","53027",,"📉 BTC -2.1% in 48 min, now $52,378
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $129.2M in 48 min
@@ -1602,7 +1602,7 @@ Today's low: $50,823
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 21:19","BTC","update","channel","yes","52836.5","53970",,,"📈 BTC +2.2% in 36 min, now $52,837
+"2026-12-03 21:19","BTC","update","channel","yes","52836.5","53970","52985",,"📈 BTC +2.2% in 36 min, now $52,837
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $57.1M in 36 min
@@ -1615,14 +1615,14 @@ Today's high: $59,627
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 21:20","BTC","followup","channel","no","54003.5","53928",,,"📈 BTC up another 2.2% since the alert at 21:19 UTC, now $54,004
+"2026-12-03 21:20","BTC","followup","channel","no","54003.5","53928","53045",,"📈 BTC up another 2.2% since the alert at 21:19 UTC, now $54,004
 (+4.4% since the move started at $51,720)
 
 - Buyers outpaced sellers on Hyperliquid by $147.8M since 21:19 UTC
 - Open positions on Hyperliquid up 3.2% since 21:19 UTC (new positions opening)
 
 Information, not advice."
-"2026-12-03 21:24","ETH","followup","channel","no","1655.75","1643",,,"📈 ETH up another 2.6% since the alert at 20:11 UTC, now $1,656
+"2026-12-03 21:24","ETH","followup","channel","no","1655.75","1643","1609.4",,"📈 ETH up another 2.6% since the alert at 20:11 UTC, now $1,656
 (+5.9% since the move started at $1,563)
 
 - Buyers outpaced sellers on Hyperliquid by $13.6M since 20:11 UTC
@@ -1668,7 +1668,7 @@ Today's high: $59,627
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 23:30","BTC","update","channel","yes","52754.5",,,,"📉 BTC -2.9% in 60 min, now $52,755
+"2026-12-03 23:30","BTC","update","channel","yes","52754.5","53350",,,"📉 BTC -2.9% in 60 min, now $52,755
 
 WHAT'S HAPPENING
 - Open positions down 2.5% on Hyperliquid during the move, down 1.3% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
@@ -1680,4 +1680,10 @@ Move started: $54,345
 Today's low: $50,823
 
 Data: Coinalyze
+Information, not advice."
+"2026-12-04 00:13","ETH","followup","channel","no","1610.15","1616",,,"📉 ETH down another 1.6% since the alert at 21:28 UTC, now $1,610
+(-3.2% since the move started at $1,664)
+
+- Open positions on Hyperliquid down 1.4% since 21:28 UTC (positions closing)
+
 Information, not advice."
