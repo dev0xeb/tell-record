@@ -2666,7 +2666,7 @@ Today's low: $20.31
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 18:23","SUI","update","watchlist","no","0.62163","0.63111","0.66078","0.60868","📉 SUI -3.1% in 33 min, now $0.6216
+"2026-12-03 18:23","SUI","update","watchlist","no","0.62163","0.63111","0.66078","0.6105","📉 SUI -3.1% in 33 min, now $0.6216
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $111.9K in 33 min
@@ -2694,7 +2694,7 @@ Today's high: $0.1102
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 18:28","UNI","extra","watchlist","no","4.41015","4.4051","4.5701",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-03 18:28","UNI","extra","watchlist","no","4.41015","4.4051","4.5701","4.111","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 UNI -2.7% in 43 min, now $4.410
 
@@ -2709,7 +2709,7 @@ Today's low: $4.227
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 18:28","AAVE","extra","watchlist","no","89.4265","90.033","94.02",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-03 18:28","AAVE","extra","watchlist","no","89.4265","90.033","94.02","86.4","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 AAVE -2.1% in 37 min, now $89.43
 
@@ -2754,7 +2754,7 @@ Today's low: $499.81
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 18:32","STRK","update","watchlist","no","0.03956","0.03896","0.0363",,"📉 STRK -10.3% in 27 min, now $0.03956
+"2026-12-03 18:32","STRK","update","watchlist","no","0.03956","0.03896","0.0363","0.03364","📉 STRK -10.3% in 27 min, now $0.03956
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $1.9M in 27 min
@@ -2767,7 +2767,7 @@ Today's low: $0.02445
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 18:32","DOGE","extra","watchlist","no","0.054661","0.054613","0.057362",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-03 18:32","DOGE","extra","watchlist","no","0.054661","0.054613","0.057362","0.054858","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 DOGE -2.6% in 41 min, now $0.05466
 
@@ -2782,7 +2782,7 @@ Today's low: $0.05257
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 18:37","ZEC","extra","watchlist","no","908.29","903.21","968.99",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-03 18:37","ZEC","extra","watchlist","no","908.29","903.21","968.99","935.94","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📈 ZEC +5.3% in 23 min, now $908.29
 
@@ -2798,7 +2798,7 @@ Today's high: $917.69
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 18:37","MEME","extra","watchlist","no","0.000445","0.000442","0.000458",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-03 18:37","MEME","extra","watchlist","no","0.000445","0.000442","0.000458","0.000374","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📈 MEME +2.1% in 18 min, now $0.0004450
 
@@ -2813,7 +2813,7 @@ Today's high: $0.0006270
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 18:37","ZEC","update","watchlist","no","923.8","903.21","968.99",,"📈 ZEC +7.1% in 23 min, now $923.80
+"2026-12-03 18:37","ZEC","update","watchlist","no","923.8","903.21","968.99","935.94","📈 ZEC +7.1% in 23 min, now $923.80
 
 WHAT'S HAPPENING
 - Price broke above today's high ($917.69)
@@ -2828,7 +2828,7 @@ Today's high: $917.69
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-03 18:43","APE","followup","watchlist","no","0.05341","0.05267","0.0526",,"↩️ APE has given back 80% of its drop ($0.05384 → $0.05167), now $0.05341
+"2026-12-03 18:43","APE","followup","watchlist","no","0.05341","0.05267","0.0526","0.04286","↩️ APE has given back 80% of its drop ($0.05384 → $0.05167), now $0.05341
 
 LEVELS
 Move started: $0.05384
@@ -2846,12 +2846,74 @@ Move started: $0.1025
 Today's low: $0.07798
 
 Information, not advice."
+"2026-12-03 19:02","STRK","followup","watchlist","no","0.03782","0.03701","0.03596","0.03183","📉 STRK down another 4.4% since the alert at 18:32 UTC, now $0.03782
+(-14.2% since the move started at $0.04409)
+
+- Sellers outpaced buyers on Hyperliquid by $859.4K since 18:32 UTC
+- Open positions on Hyperliquid down 9.0% since 18:32 UTC (positions closing)
+
+Information, not advice."
+"2026-12-03 19:21","NEAR","extra","watchlist","no","3.34305","3.3073","3.5098","3.2206","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 NEAR -2.8% in 14 min, now $3.343
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $3.1M in 14 min
+- Open positions down 6.1% on Hyperliquid during the move, down 3.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $3.441
+Today's low: $2.995
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-03 19:24","STRK","update","watchlist","no","0.03907","0.0366","0.03555","0.03157","📈 STRK +4.4% in 22 min, now $0.03907
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $362.1K in 22 min
+- Funding on Hyperliquid -0.0072% per hour, the lowest in 7 days (shorts pay longs)
+Price rose; open positions barely changed. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.03742
+Today's high: $0.04422
+
+Information, not advice."
 "2026-12-03 19:32","BTC","followup","channel","no","51194","52396","52836",,"📉 BTC down another 2.1% since the follow-up at 18:11 UTC, now $51,194
 (-6.1% since the move started at $54,548)
 
 - Sellers outpaced buyers on Hyperliquid by $56.5M since 18:11 UTC
 - Open positions on Hyperliquid down 6.1% since 18:11 UTC (positions closing)
 
+Information, not advice."
+"2026-12-03 19:35","HYPE","extra","watchlist","no","63.0665","63.564","65.374",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 HYPE -3.5% in 57 min, now $63.07
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $13.3M in 57 min
+- Open positions down 0.5% on Hyperliquid during the move, up 0.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $65.38
+Today's low: $57.00
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-03 19:35","NEAR","update","watchlist","no","3.29395","3.2919","3.4922",,"📉 NEAR -4.3% in 27 min, now $3.294
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $4.1M in 27 min
+- Open positions down 6.3% on Hyperliquid during the move, down 3.6% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $3.441
+Today's low: $2.995
+
+Data: Coinalyze
 Information, not advice."
 "2026-12-03 20:10","BTC","update","channel","yes","52395","52073","52852",,"📈 BTC +2.5% in 3 min, now $52,395
 
@@ -3149,14 +3211,14 @@ ZEC: +0.6% to $936.31
 SOL: +0.5% to $66.27
 
 Information, not advice."
-"2026-12-04 14:44","BTC","followup","channel","no","51350.5","51113",,,"↩️ BTC has given back 76% of its rise ($50,940 → $52,626), now $51,351
+"2026-12-04 14:44","BTC","followup","channel","no","51350.5","51113","49743",,"↩️ BTC has given back 76% of its rise ($50,940 → $52,626), now $51,351
 
 LEVELS
 Move started: $50,940
 Highest in the move: $52,626
 
 Information, not advice."
-"2026-12-04 14:44","BTC","update","channel","yes","51305.5","51113",,,"📉 BTC -2.4% in 60 min, now $51,306
+"2026-12-04 14:44","BTC","update","channel","yes","51305.5","51113","49743",,"📉 BTC -2.4% in 60 min, now $51,306
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $124.2M in 60 min
@@ -3170,7 +3232,7 @@ Today's low: $50,092
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 14:45","ETH","update","channel","yes","1561.05","1560",,,"📉 ETH -2.3% in 13 min, now $1,561
+"2026-12-04 14:45","ETH","update","channel","yes","1561.05","1560","1546.8",,"📉 ETH -2.3% in 13 min, now $1,561
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $14.0M in 13 min
@@ -3179,5 +3241,11 @@ Price fell; open positions barely changed. Sellers outpaced buyers on Hyperliqui
 LEVELS
 Move started: $1,597
 Today's low: $1,534
+
+Information, not advice."
+"2026-12-04 18:01","BTC","update","channel","no","49534.5","49047",,,"📉 BTC down another 3.5% since the alert at 14:44 UTC, now $49,535
+(-5.8% since the move started at $52,583)
+
+- Open positions on Hyperliquid up 9.2% since 14:44 UTC (new positions opening)
 
 Information, not advice."
