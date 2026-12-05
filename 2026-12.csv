@@ -5216,14 +5216,14 @@ Today's low: $60.42
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 22:40","BTC","followup","channel","no","47509","46160","43706",,"↩️ BTC has given back 99% of its rise ($47,496 → $48,872), now $47,509
+"2026-12-04 22:40","BTC","followup","channel","no","47509","46160","43706","43437","↩️ BTC has given back 99% of its rise ($47,496 → $48,872), now $47,509
 
 LEVELS
 Move started: $47,496
 Highest in the move: $48,872
 
 Information, not advice."
-"2026-12-04 22:40","BTC","update","channel","no","47331","46160","43706",,"📉 BTC -3.0% in 32 min, now $47,331
+"2026-12-04 22:40","BTC","update","channel","no","47331","46160","43706","43437","📉 BTC -3.0% in 32 min, now $47,331
 
 WHAT'S HAPPENING
 - Price fell below today's low ($47,484)
@@ -5238,7 +5238,7 @@ Today's low: $47,484
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 22:40","XRP","extra","watchlist","no","0.75722","0.72989","0.71282",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-04 22:40","XRP","extra","watchlist","no","0.75722","0.72989","0.71282","0.73435","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 XRP -2.8% in 32 min, now $0.7572
 
@@ -5255,41 +5255,451 @@ Today's low: $0.7608
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 22:44","ETH","followup","channel","no","1469.6","1426.1","1370.3",,"📉 ETH down another 3.1% since the alert at 20:29 UTC, now $1,470
+"2026-12-04 22:44","ETH","followup","channel","no","1469.6","1426.1","1370.3","1336.1","📉 ETH down another 3.1% since the alert at 20:29 UTC, now $1,470
 (-8.0% since the move started at $1,597)
 
 - Open positions on Hyperliquid down 1.6% since 20:29 UTC (positions closing)
 
 Information, not advice."
-"2026-12-04 22:46","ETH","followup","channel","no","1424.95","1426.4","1371.2",,"📉 ETH down another 3.0% since the follow-up at 22:44 UTC, now $1,425
+"2026-12-04 22:45","BNB","followup","watchlist","no","457.685","433.18","422.57",,"📉 BNB down another 3.1% since the alert at 20:29 UTC, now $457.69
+(-6.0% since the move started at $487.02)
+
+- Open positions on Hyperliquid up 13.3% since 20:29 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 22:45","DOGE","update","watchlist","no","0.050779","0.047237","0.044648","0.044564","📉 DOGE -4.0% in 37 min, now $0.05078
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.05234)
+- Sellers outpaced buyers on Hyperliquid by $8.6K in 37 min
+- About $741K of DOGE longs were liquidated in the last 37 min (Bybit $433K, OKX $308K)
+Price fell; open positions barely changed. Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.05291
+Today's low: $0.05234
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:45","ENA","extra","watchlist","no","0.091614","0.085707","0.082567","0.088713","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 ENA -3.6% in 37 min, now $0.09161
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.09258)
+- Sellers outpaced buyers on Hyperliquid by $347.3K in 37 min
+- Open positions up 0.6% on Hyperliquid during the move, down 0.9% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0028% per hour, the lowest in 7 days (shorts pay longs)
+Price fell while open positions rose (new positions opening). Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.09500
+Today's low: $0.09258
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:46","XRP","update","watchlist","no","0.746785","0.73206","0.71422","0.73483","📉 XRP down another 4.4% since the alert at 17:38 UTC, now $0.7468
+(-7.3% since the move started at $0.8058)
+
+Information, not advice."
+"2026-12-04 22:46","ADA","followup","watchlist","no","0.12766","0.12142","0.11624","0.12158","📉 ADA down another 3.2% since the alert at 20:31 UTC, now $0.1277
+(-6.3% since the move started at $0.1362)
+
+Information, not advice."
+"2026-12-04 22:46","UNI","update","watchlist","no","3.87745","3.7369","3.6558","3.7419","📉 UNI -4.6% in 38 min, now $3.877
+
+WHAT'S HAPPENING
+- Price fell below today's low ($4.003)
+- Sellers outpaced buyers on Hyperliquid by $620.5K in 38 min
+- Open positions down 2.8% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $4.065
+Today's low: $4.003
+
+Information, not advice."
+"2026-12-04 22:46","ALGO","extra","watchlist","no","0.095171","0.10292","0.099297",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 ALGO -2.6% in 13 min, now $0.09517
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $52.3K in 13 min
+- Open positions down 1.6% on Hyperliquid during the move, down 0.8% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.09772
+Today's low: $0.09141
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:46","ETH","followup","channel","no","1424.95","1426.4","1371.2","1333.1","📉 ETH down another 3.0% since the follow-up at 22:44 UTC, now $1,425
 (-10.8% since the move started at $1,597)
 
 - Sellers outpaced buyers on Hyperliquid by $57.2M since 22:44 UTC
 - Open positions on Hyperliquid down 3.6% since 22:44 UTC (positions closing)
 
 Information, not advice."
-"2026-12-04 22:47","BTC","followup","channel","no","45937","45678","43753",,"📉 BTC down another 2.9% since the alert at 22:40 UTC, now $45,937
+"2026-12-04 22:46","TRUMP","extra","watchlist","no","0.73561","0.693","0.6777","0.74588","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 TRUMP -4.9% in 14 min, now $0.7356
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.7576)
+- Sellers outpaced buyers on Hyperliquid by $165.3K in 14 min
+- Open positions up 0.7% on Hyperliquid during the move, down 0.9% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price fell while open positions rose (new positions opening). Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.7731
+Today's low: $0.7576
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:46","PUMP","followup","watchlist","no","0.002276","0.002203","0.002159","0.00219","📉 PUMP down another 5.4% since the alert at 20:31 UTC, now $0.002276
+(-10.3% since the move started at $0.002537)
+
+Information, not advice."
+"2026-12-04 22:46","ENA","update","watchlist","no","0.089728","0.085247","0.082704","0.088598","📉 ENA -5.5% in 38 min, now $0.08973
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.09258)
+- Sellers outpaced buyers on Hyperliquid by $638.8K in 38 min
+- Open positions up 0.7% on Hyperliquid during the move, down 0.9% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0029% per hour, the lowest in 7 days (shorts pay longs)
+Price fell while open positions rose (new positions opening). Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.09500
+Today's low: $0.09258
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:46","NEAR","extra","watchlist","no","3.07625","2.9788","2.6732","2.8188","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 NEAR -4.2% in 38 min, now $3.076
+
+WHAT'S HAPPENING
+- Price fell below today's low ($3.131)
+- Sellers outpaced buyers on Hyperliquid by $1.9M in 38 min
+- Open positions down 0.9% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $3.211
+Today's low: $3.131
+
+Information, not advice."
+"2026-12-04 22:47","NEAR","update","watchlist","no","3.05295","2.9725","2.6877","2.8122","📉 NEAR -4.9% in 38 min, now $3.053
+
+WHAT'S HAPPENING
+- Price fell below today's low ($3.131)
+- Sellers outpaced buyers on Hyperliquid by $2.7M in 38 min
+- Open positions down 1.4% on Hyperliquid during the move, down 0.3% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $3.211
+Today's low: $3.131
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:47","ZEC","extra","watchlist","no","911.395","916.99","799.77","846.55","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 ZEC -5.2% in 39 min, now $911.40
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $19.9M in 39 min
+- Open positions down 5.8% on Hyperliquid during the move, down 2.9% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $961.55
+Today's low: $868.60
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:47","SOL","update","watchlist","no","57.8785","58.127","55.646","56.514","📉 SOL -5.4% in 59 min, now $57.88
+
+WHAT'S HAPPENING
+- Price fell below today's low ($60.42)
+- Open positions down 2.1% on Hyperliquid during the move, down 0.5% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $3.8M of SOL longs were liquidated on Bybit in the last 59 min
+Price and open positions both fell. Buying vs selling isn't clear (Tell missed part of the move).
+
+LEVELS
+Move started: $61.15
+Today's low: $60.42
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:47","LIT","extra","watchlist","no","2.15705","2.0406","1.9812","2.0793","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 LIT -5.5% in 42 min, now $2.157
+
+WHAT'S HAPPENING
+- Price fell below today's low ($2.199)
+- Sellers outpaced buyers on Hyperliquid by $1.1M in 42 min
+- Open positions down 0.5% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $2.282
+Today's low: $2.199
+
+Information, not advice."
+"2026-12-04 22:47","ALGO","followup","watchlist","no","0.093233","0.10437","0.10069",,"↩️ ALGO has given back 73% of its rise ($0.09155 → $0.09772), now $0.09323
+
+LEVELS
+Move started: $0.09155
+Highest in the move: $0.09772
+
+Information, not advice."
+"2026-12-04 22:47","BTC","followup","channel","no","45937","45678","43753","43306","📉 BTC down another 2.9% since the alert at 22:40 UTC, now $45,937
 (-5.8% since the move started at $48,791)
 
 - Sellers outpaced buyers on Hyperliquid by $68.8M since 22:40 UTC
 - Open positions on Hyperliquid down 2.8% since 22:40 UTC (positions closing)
 
 Information, not advice."
-"2026-12-04 22:47","ETH","update","channel","no","1398.55","1429.6","1373.5",,"📉 ETH down another 1.9% since the follow-up at 22:46 UTC, now $1,399
+"2026-12-04 22:47","ZEC","update","watchlist","no","910.415","916.99","799.77","846.55","📉 ZEC -5.3% in 39 min, now $910.42
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $20.0M in 39 min
+- Open positions down 5.8% on Hyperliquid during the move, down 2.9% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $961.55
+Today's low: $868.60
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:47","XRP","followup","watchlist","no","0.72288","0.73591","0.71519","0.73341","📉 XRP down another 3.2% since the alert at 22:46 UTC, now $0.7229
+(-10.3% since the move started at $0.8058)
+
+- Sellers outpaced buyers on Hyperliquid by $2.5M since 22:46 UTC
+- Open positions on Hyperliquid up 1.0% since 22:46 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 22:47","LIT","update","watchlist","no","2.1371","2.0406","1.9812","2.0793","📉 LIT -6.4% in 42 min, now $2.137
+
+WHAT'S HAPPENING
+- Price fell below today's low ($2.199)
+- Sellers outpaced buyers on Hyperliquid by $1.9M in 42 min
+- Open positions down 1.0% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $2.282
+Today's low: $2.199
+
+Information, not advice."
+"2026-12-04 22:47","TRUMP","update","watchlist","no","0.71081","0.6942","0.68133","0.74462","📉 TRUMP -8.1% in 14 min, now $0.7108
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.7576)
+- Sellers outpaced buyers on Hyperliquid by $277.3K in 14 min
+- Open positions up 0.9% on Hyperliquid during the move, down 0.9% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price fell while open positions rose (new positions opening). Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.7731
+Today's low: $0.7576
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:47","DOGE","followup","watchlist","no","0.049145","0.047064","0.045","0.044473","📉 DOGE down another 3.2% since the alert at 22:45 UTC, now $0.04915
+(-7.1% since the move started at $0.05291)
+
+- Sellers outpaced buyers on Hyperliquid by $841.0K since 22:45 UTC
+- Open positions on Hyperliquid up 5.3% since 22:45 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 22:47","BNB","followup","watchlist","no","443.565","433.44","424.41",,"📉 BNB down another 3.1% since the follow-up at 22:45 UTC, now $443.57
+(-8.9% since the move started at $487.02)
+
+- Sellers outpaced buyers on Hyperliquid by $1.2M since 22:45 UTC
+- Open positions on Hyperliquid up 6.5% since 22:45 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 22:47","ADA","followup","watchlist","no","0.122945","0.12176","0.11694","0.12127","📉 ADA down another 3.7% since the follow-up at 22:46 UTC, now $0.1229
+(-9.7% since the move started at $0.1362)
+
+- Sellers outpaced buyers on Hyperliquid by $770.2K since 22:46 UTC
+- Open positions on Hyperliquid down 1.1% since 22:46 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:47","ETH","update","channel","no","1398.55","1429.6","1373.5","1329.1","📉 ETH down another 1.9% since the follow-up at 22:46 UTC, now $1,399
 (-12.4% since the move started at $1,597)
 
 - Sellers outpaced buyers on Hyperliquid by $18.2M since 22:46 UTC
 - Open positions on Hyperliquid down 1.0% since 22:46 UTC (positions closing)
 
 Information, not advice."
-"2026-12-04 22:48","ETH","followup","channel","no","1358.55","1430.3","1378.3",,"📉 ETH down another 2.9% since the alert at 22:47 UTC, now $1,359
+"2026-12-04 22:47","HYPE","update","watchlist","no","59.986","61.799","58.019","59.221","📉 HYPE -4.4% in 39 min, now $59.99
+
+WHAT'S HAPPENING
+- Price fell below today's low ($60.62)
+- Sellers outpaced buyers on Hyperliquid by $12.8M in 39 min
+- Open positions down 0.6% on Hyperliquid during the move, down 0.6% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $62.72
+Today's low: $60.62
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:47","UNI","followup","watchlist","no","3.664","3.7401","3.676","3.7363","📉 UNI down another 5.5% since the alert at 22:46 UTC, now $3.664
+(-9.9% since the move started at $4.065)
+
+- Sellers outpaced buyers on Hyperliquid by $222.0K since 22:46 UTC
+
+Information, not advice."
+"2026-12-04 22:47","BNB","update","watchlist","no","432.555","433.44","424.41",,"📉 BNB down another 2.5% since the follow-up at 22:47 UTC, now $432.56
+(-11.2% since the move started at $487.02)
+
+- Sellers outpaced buyers on Hyperliquid by $231.6K since 22:47 UTC
+- Open positions on Hyperliquid down 0.7% since 22:47 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:47","SOL","followup","watchlist","no","55.416","58.127","55.646","56.514","📉 SOL down another 4.3% since the alert at 22:47 UTC, now $55.42
+(-9.4% since the move started at $61.15)
+
+- Sellers outpaced buyers on Hyperliquid by $5.9M since 22:47 UTC
+- Open positions on Hyperliquid down 0.9% since 22:47 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:48","NEAR","followup","watchlist","no","2.89235","2.9631","2.6932","2.8141","📉 NEAR down another 5.3% since the alert at 22:47 UTC, now $2.892
+(-9.9% since the move started at $3.211)
+
+- Sellers outpaced buyers on Hyperliquid by $3.9M since 22:47 UTC
+- Open positions on Hyperliquid down 3.3% since 22:47 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:48","DOGE","followup","watchlist","no","0.0475","0.04694","0.045139","0.044477","📉 DOGE down another 3.3% since the follow-up at 22:47 UTC, now $0.04750
+(-10.2% since the move started at $0.05291)
+
+- Buyers outpaced sellers on Hyperliquid by $66.5K since 22:47 UTC
+- Open positions on Hyperliquid down 2.1% since 22:47 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:48","ENA","followup","watchlist","no","0.084649","0.085279","0.083355","0.088244","📉 ENA down another 5.7% since the alert at 22:46 UTC, now $0.08465
+(-10.9% since the move started at $0.09500)
+
+- Sellers outpaced buyers on Hyperliquid by $1.1M since 22:46 UTC
+- Open positions on Hyperliquid down 1.8% since 22:46 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:48","ADA","update","watchlist","no","0.120005","0.12155","0.11744","0.12113","📉 ADA down another 2.4% since the follow-up at 22:47 UTC, now $0.1200
+(-11.9% since the move started at $0.1362)
+
+- Buyers outpaced sellers on Hyperliquid by $359.8K since 22:47 UTC
+- Open positions on Hyperliquid up 2.0% since 22:47 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 22:48","PUMP","followup","watchlist","no","0.002154","0.002204","0.002177","0.002183","📉 PUMP down another 5.4% since the follow-up at 22:46 UTC, now $0.002154
+(-15.1% since the move started at $0.002537)
+
+- Sellers outpaced buyers on Hyperliquid by $1.4M since 22:46 UTC
+- Open positions on Hyperliquid down 3.2% since 22:46 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:48","ETH","followup","channel","no","1358.55","1430.3","1378.3","1329.1","📉 ETH down another 2.9% since the alert at 22:47 UTC, now $1,359
 (-14.9% since the move started at $1,597)
 
 - Sellers outpaced buyers on Hyperliquid by $20.0M since 22:47 UTC
 - Open positions on Hyperliquid down 1.9% since 22:47 UTC (positions closing)
 
 Information, not advice."
-"2026-12-04 22:49","ETH","update","channel","no","1392.7","1423.5","1375",,"📈 ETH +3.0% in 1 min, now $1,393
+"2026-12-04 22:48","XRP","followup","watchlist","no","0.69998","0.73709","0.71838","0.73351","📉 XRP down another 3.2% since the follow-up at 22:47 UTC, now $0.7000
+(-13.1% since the move started at $0.8058)
+
+- Sellers outpaced buyers on Hyperliquid by $627.0K since 22:47 UTC
+- Open positions on Hyperliquid down 0.8% since 22:47 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:49","LIT","followup","watchlist","no","2.01485","2.0074","1.9723","2.0761","📉 LIT down another 5.7% since the alert at 22:47 UTC, now $2.015
+(-11.7% since the move started at $2.282)
+
+- Sellers outpaced buyers on Hyperliquid by $1.7M since 22:47 UTC
+- Open positions on Hyperliquid down 0.6% since 22:47 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:49","STRK","followup","watchlist","no","0.02877","0.03144","0.03431","0.05689","📉 STRK down another 5.2% since the alert at 22:46 UTC, now $0.02877
+(-21.2% since the move started at $0.03650)
+
+- Sellers outpaced buyers on Hyperliquid by $110.0K since 22:46 UTC
+- Open positions on Hyperliquid down 4.3% since 22:46 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:49","BNB","followup","watchlist","no","419.57","430.01","425.24",,"📉 BNB down another 3.0% since the alert at 22:47 UTC, now $419.57
+(-13.8% since the move started at $487.02)
+
+- Sellers outpaced buyers on Hyperliquid by $424.2K since 22:47 UTC
+- Open positions on Hyperliquid up 1.6% since 22:47 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 22:49","LIT","followup","watchlist","no","1.89895","2.0074","1.9723","2.0761","📉 LIT down another 5.8% since the follow-up at 22:49 UTC, now $1.899
+(-16.8% since the move started at $2.282)
+
+Information, not advice."
+"2026-12-04 22:49","XMR","update","watchlist","no","286.37","281.19","275.14","242.7","📉 XMR -7.8% in 60 min, now $286.37
+
+WHAT'S HAPPENING
+- Price fell below today's low ($308.58)
+- Open positions down 1.4% on Hyperliquid during the move, down 0.8% in 1 hour across Bybit and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Buying vs selling isn't clear (Tell missed part of the move).
+
+LEVELS
+Move started: $310.61
+Today's low: $308.58
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:49","PUMP","update","watchlist","no","0.002073","0.002188","0.002178","0.002183","📉 PUMP down another 3.8% since the follow-up at 22:48 UTC, now $0.002073
+(-18.3% since the move started at $0.002537)
+
+- Sellers outpaced buyers on Hyperliquid by $767.9K since 22:48 UTC
+- Open positions on Hyperliquid down 1.7% since 22:48 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 22:49","VVV","update","watchlist","no","20.693","21.767","20.746","23.448","📉 VVV -8.2% in 45 min, now $20.69
+
+WHAT'S HAPPENING
+- Price fell below today's low ($21.58)
+- Sellers outpaced buyers on Hyperliquid by $235.8K in 45 min
+Price fell; open positions barely changed. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $22.54
+Today's low: $21.58
+
+Information, not advice."
+"2026-12-04 22:49","ALGO","followup","watchlist","no","0.08915","0.10324","0.10212",,"📉 ALGO down another 4.2% since the alert at 22:47 UTC, now $0.08915
+(-8.8% since the move started at $0.09772)
+
+- Sellers outpaced buyers on Hyperliquid by $99.8K since 22:47 UTC
+- Open positions on Hyperliquid up 1.7% since 22:47 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 22:49","DOGE","update","watchlist","no","0.046248","0.046737","0.045072","0.044363","📈 DOGE +6.0% in 1 min, now $0.04625
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $101.8K in 1 min
+- Open positions down 0.6% on Hyperliquid during the move, up 1.2% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0026% per hour, the lowest in 7 days (shorts pay longs)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.04364
+Today's high: $0.05756
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:49","ETH","update","channel","no","1392.7","1423.5","1375","1327.1","📈 ETH +3.0% in 1 min, now $1,393
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $6.5M in 1 min
@@ -5302,7 +5712,7 @@ Today's high: $1,627
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 22:50","BTC","update","channel","no","45952.5","45400","43890",,"📈 BTC +2.7% in 1 min, now $45,953
+"2026-12-04 22:50","BTC","update","channel","no","45952.5","45400","43890","43340","📈 BTC +2.7% in 1 min, now $45,953
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $27.3M in 1 min
@@ -5314,7 +5724,124 @@ Move started: $44,735
 Today's high: $53,636
 
 Information, not advice."
-"2026-12-04 23:04","BTC","update","channel","no","45507.5","45307","44235",,"📉 BTC -6.7% in 56 min, now $45,508
+"2026-12-04 22:50","SOL","update","watchlist","no","55.1785","57.647","55.92","56.52","📈 SOL +4.4% in 1 min, now $55.18
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $2.9M in 1 min
+- Open positions down 0.5% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $52.85
+Today's high: $69.87
+
+Information, not advice."
+"2026-12-04 22:50","BNB","update","watchlist","no","424.8","429.54","426.25",,"📈 BNB +3.1% in 1 min, now $424.80
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $1.7M in 1 min
+- Open positions down 6.5% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $412.16
+Today's high: $526.32
+
+Information, not advice."
+"2026-12-04 22:50","XRP","update","watchlist","no","0.723125","0.73294","0.71852","0.73437","📈 XRP +3.7% in 1 min, now $0.7231
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $301.4K in 1 min
+- Open positions down 0.6% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.6974
+Today's high: $0.8727
+
+Information, not advice."
+"2026-12-04 22:50","PUMP","update","watchlist","no","0.002173","0.002182","0.002176","0.00218","📈 PUMP +5.3% in 1 min, now $0.002173
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $798.7K in 1 min
+- Open positions up 2.6% on Hyperliquid during the move (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.002063
+Today's high: $0.002672
+
+Information, not advice."
+"2026-12-04 22:50","ADA","update","watchlist","no","0.119955","0.12069","0.11772","0.1208","📈 ADA +3.3% in 1 min, now $0.1200
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $155.3K in 1 min
+- Open positions down 1.1% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.1161
+Today's high: $0.1429
+
+Information, not advice."
+"2026-12-04 22:50","LIT","update","watchlist","no","1.87755","2","1.9766","2.077","📈 LIT +8.0% in 1 min, now $1.878
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $186.9K in 1 min
+Price rose; open positions barely changed. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $1.738
+Today's high: $2.540
+
+Information, not advice."
+"2026-12-04 22:50","ENA","update","watchlist","no","0.085754","0.084934","0.083212","0.088257","📈 ENA +5.3% in 1 min, now $0.08575
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $202.8K in 1 min
+- Open positions down 1.6% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0039% per hour, the lowest in 7 days (shorts pay longs)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.08145
+Today's high: $0.1038
+
+Information, not advice."
+"2026-12-04 22:51","NEAR","update","watchlist","no","2.94015","2.9406","2.6825","2.8091","📈 NEAR +5.0% in 2 min, now $2.940
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $604.7K in 2 min
+- Open positions down 0.7% on Hyperliquid during the move, down 3.8% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $2.800
+Today's high: $3.534
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 22:51","ZEC","update","watchlist","no","934.915","909.84","803.73","843.45","📈 ZEC +8.0% in 2 min, now $934.92
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $12.1M in 2 min
+- Open positions up 1.4% on Hyperliquid during the move, down 3.4% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $865.36
+Today's high: $983.96
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:01","DOGE","followup","watchlist","no","0.047668","0.047005","0.04549","0.044008","📈 DOGE up another 3.1% since the alert at 22:49 UTC, now $0.04767
+(+9.2% since the move started at $0.04364)
+
+- Buyers outpaced sellers on Hyperliquid by $989.0K since 22:49 UTC
+- Open positions on Hyperliquid down 1.5% since 22:49 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:04","BTC","update","channel","no","45507.5","45307","44235","42839","📉 BTC -6.7% in 56 min, now $45,508
 
 WHAT'S HAPPENING
 - Price fell below today's low ($47,484)
@@ -5329,14 +5856,46 @@ Today's low: $47,484
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 23:06","ETH","followup","channel","no","1377.15","1410.3","1385.8",,"↩️ ETH has given back 63% of its rise ($1,352 → $1,420), now $1,377
+"2026-12-04 23:05","ENA","update","watchlist","no","0.084203","0.083921","0.084768","0.087791","📉 ENA -11.4% in 57 min, now $0.08420
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.09258)
+- Sellers outpaced buyers on Hyperliquid by $1.9M in 57 min
+- Open positions down 4.0% on Hyperliquid during the move, down 5.5% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $966K of ENA longs were liquidated on Bybit in the last 57 min
+- Funding on Hyperliquid -0.0040% per hour, the lowest in 7 days (shorts pay longs)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.09500
+Today's low: $0.09258
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:06","NEAR","update","watchlist","no","2.8876","2.8909","2.7345","2.7934","📉 NEAR -10.1% in 58 min, now $2.888
+
+WHAT'S HAPPENING
+- Price fell below today's low ($3.131)
+- Sellers outpaced buyers on Hyperliquid by $6.4M in 58 min
+- Open positions down 6.5% on Hyperliquid during the move, down 4.4% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $1.6M of NEAR longs were liquidated on Bybit in the last 58 min
+- Funding on Hyperliquid -0.0034% per hour, the lowest in 7 days (shorts pay longs)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $3.211
+Today's low: $3.131
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:06","ETH","followup","channel","no","1377.15","1410.3","1385.8","1317.7","↩️ ETH has given back 63% of its rise ($1,352 → $1,420), now $1,377
 
 LEVELS
 Move started: $1,352
 Highest in the move: $1,420
 
 Information, not advice."
-"2026-12-04 23:06","ETH","update","channel","yes","1375.9","1410.3","1385.8",,"📉 ETH -9.2% in 58 min, now $1,376
+"2026-12-04 23:06","ETH","update","channel","yes","1375.9","1410.3","1385.8","1317.7","📉 ETH -9.2% in 58 min, now $1,376
 
 WHAT'S HAPPENING
 - Price fell below today's low ($1,495)
@@ -5352,27 +5911,173 @@ Today's low: $1,495
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 23:07","BTC","followup","channel","no","44241","44738","43746",,"📉 BTC down another 2.8% since the alert at 23:04 UTC, now $44,241
+"2026-12-04 23:06","XRP","update","watchlist","no","0.71029","0.72479","0.71951","0.72833","📉 XRP -8.8% in 58 min, now $0.7103
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.7608)
+- Sellers outpaced buyers on Hyperliquid by $2.7M in 58 min
+- Open positions down 6.1% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0023% per hour, the lowest in 7 days (shorts pay longs)
+Price and open positions both fell. Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.7789
+Today's low: $0.7608
+
+Information, not advice."
+"2026-12-04 23:06","STRK","update","watchlist","no","0.02934","0.03222","0.03563","0.05775","📉 STRK -8.4% in 30 min, now $0.02934
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.03032)
+- Sellers outpaced buyers on Hyperliquid by $174.8K in 30 min
+- Open positions down 6.9% on Hyperliquid during the move, down 6.5% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.03204
+Today's low: $0.03032
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:07","BTC","followup","channel","no","44241","44738","43746","42910","📉 BTC down another 2.8% since the alert at 23:04 UTC, now $44,241
 (-9.3% since the move started at $48,791)
 
 - Sellers outpaced buyers on Hyperliquid by $94.0M since 23:04 UTC
 - Open positions on Hyperliquid down 1.7% since 23:04 UTC (positions closing)
 
 Information, not advice."
-"2026-12-04 23:07","ETH","followup","channel","no","1337.5","1408.5","1379.9",,"📉 ETH down another 2.8% since the alert at 23:06 UTC, now $1,338
+"2026-12-04 23:07","PUMP","update","watchlist","no","0.002125","0.002176","0.002214","0.002169","📉 PUMP -12.2% in 58 min, now $0.002125
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.002393)
+- Sellers outpaced buyers on Hyperliquid by $12.6K in 58 min
+- Open positions up 0.5% on Hyperliquid during the move (new positions opening; can't tell if mostly longs or shorts)
+Price fell while open positions rose (new positions opening). Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.002419
+Today's low: $0.002393
+
+Information, not advice."
+"2026-12-04 23:07","UNI","update","watchlist","no","3.59185","3.6727","3.7052","3.7151","📉 UNI -11.6% in 59 min, now $3.592
+
+WHAT'S HAPPENING
+- Price fell below today's low ($4.003)
+- Sellers outpaced buyers on Hyperliquid by $915.5K in 59 min
+- Open positions down 5.0% on Hyperliquid during the move, down 3.9% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $820K of UNI longs were liquidated in the last 59 min (OKX $446K, Bybit $374K)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $4.065
+Today's low: $4.003
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:07","BNB","followup","watchlist","no","421.41","428.01","425.58",,"↩️ BNB has given back 60% of its rise ($412.16 → $435.46), now $421.41
+
+LEVELS
+Move started: $412.16
+Highest in the move: $435.46
+
+Information, not advice."
+"2026-12-04 23:07","ADA","followup","watchlist","no","0.118995","0.11882","0.11787","0.12078","↩️ ADA has given back 61% of its rise ($0.1161 → $0.1234), now $0.1190
+
+LEVELS
+Move started: $0.1161
+Highest in the move: $0.1234
+
+Information, not advice."
+"2026-12-04 23:07","BNB","update","watchlist","no","419.665","428.01","425.58",,"📉 BNB -12.0% in 59 min, now $419.67
+
+WHAT'S HAPPENING
+- Price fell below today's low ($470.51)
+- Sellers outpaced buyers on Hyperliquid by $1.1M in 59 min
+- Open positions up 4.7% on Hyperliquid during the move (new positions opening; can't tell if mostly longs or shorts)
+Price fell while open positions rose (new positions opening). Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $476.90
+Today's low: $470.51
+
+Information, not advice."
+"2026-12-04 23:07","ADA","update","watchlist","no","0.118145","0.11882","0.11787","0.12078","📉 ADA -11.5% in 59 min, now $0.1181
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.1317)
+- Sellers outpaced buyers on Hyperliquid by $907.7K in 59 min
+- Open positions down 2.7% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.1334
+Today's low: $0.1317
+
+Information, not advice."
+"2026-12-04 23:07","ETH","followup","channel","no","1337.5","1408.5","1379.9","1320.1","📉 ETH down another 2.8% since the alert at 23:06 UTC, now $1,338
 (-11.7% since the move started at $1,515)
 
 - Sellers outpaced buyers on Hyperliquid by $20.0M since 23:06 UTC
 
 Information, not advice."
-"2026-12-04 23:07","BTC","followup","channel","no","42953.5","44738","43746",,"📉 BTC down another 2.9% since the follow-up at 23:07 UTC, now $42,954
+"2026-12-04 23:07","SOL","followup","watchlist","no","54.4255","56.624","55.887","56.149","↩️ SOL has given back 62% of its rise ($52.85 → $57.03), now $54.43
+
+LEVELS
+Move started: $52.85
+Highest in the move: $57.03
+
+Information, not advice."
+"2026-12-04 23:07","DOGE","followup","watchlist","no","0.045189","0.046172","0.045176","0.044165","↩️ DOGE has given back 62% of its rise ($0.04364 → $0.04773), now $0.04519
+
+LEVELS
+Move started: $0.04364
+Highest in the move: $0.04773
+
+Information, not advice."
+"2026-12-04 23:07","ALGO","update","watchlist","no","0.091304","0.10374","0.10287",,"📉 ALGO -6.6% in 34 min, now $0.09130
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.09141)
+- Sellers outpaced buyers on Hyperliquid by $447.5K in 34 min
+- Open positions up 4.8% on Hyperliquid during the move, up 0.4% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price fell while open positions rose (new positions opening). Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.09772
+Today's low: $0.09141
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:07","BTC","followup","channel","no","42953.5","44738","43746","42910","📉 BTC down another 2.9% since the follow-up at 23:07 UTC, now $42,954
 (-12.0% since the move started at $48,791)
 
 - Sellers outpaced buyers on Hyperliquid by $39.7M since 23:07 UTC
 - Open positions on Hyperliquid down 3.9% since 23:07 UTC (positions closing)
 
 Information, not advice."
-"2026-12-04 23:08","ETH","update","channel","yes","1376.65","1407.9","1381.5",,"📈 ETH +3.9% in 1 min, now $1,377
+"2026-12-04 23:07","SOL","update","watchlist","no","54.131","56.624","55.887","56.149","📉 SOL -11.5% in 59 min, now $54.13
+
+WHAT'S HAPPENING
+- Price fell below today's low ($60.30)
+- Sellers outpaced buyers on Hyperliquid by $21.0M in 59 min
+- Open positions down 4.8% on Hyperliquid during the move, down 7.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $10.5M of SOL longs were liquidated in the last 59 min (Bybit $9.4M, OKX $1.1M)
+- Funding on Hyperliquid -0.0078% per hour, the lowest in 7 days (shorts pay longs)
+Price and open positions both fell. Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $61.14
+Today's low: $60.30
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:08","XRP","followup","watchlist","no","0.688085","0.72164","0.71784","0.73068","📉 XRP down another 3.1% since the alert at 23:06 UTC, now $0.6881
+(-11.7% since the move started at $0.7789)
+
+- Buyers outpaced sellers on Hyperliquid by $19.2K since 23:06 UTC
+
+Information, not advice."
+"2026-12-04 23:08","ETH","update","channel","yes","1376.65","1407.9","1381.5","1322.9","📈 ETH +3.9% in 1 min, now $1,377
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $8.7M in 1 min
@@ -5383,7 +6088,7 @@ Move started: $1,325
 Today's high: $1,627
 
 Information, not advice."
-"2026-12-04 23:09","ETH","update","channel","yes","1343.55","1400.1","1379.2",,"📉 ETH -11.2% in 60 min, now $1,344
+"2026-12-04 23:09","ETH","update","channel","yes","1343.55","1400.1","1379.2","1322.7","📉 ETH -11.2% in 60 min, now $1,344
 
 WHAT'S HAPPENING
 - Price fell below today's low ($1,495)
@@ -5398,7 +6103,113 @@ Today's low: $1,495
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 23:10","BTC","update","channel","no","42939.5","44841","43903",,"📈 BTC +2.8% in 1 min, now $42,940
+"2026-12-04 23:09","TRUMP","followup","watchlist","no","0.65867","0.67318","0.69417","0.73922","📉 TRUMP down another 7.3% since the alert at 22:47 UTC, now $0.6587
+(-14.8% since the move started at $0.7731)
+
+- Buyers outpaced sellers on Hyperliquid by $327.7K since 22:47 UTC
+- Open positions on Hyperliquid up 4.1% since 22:47 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 23:09","DOGE","update","watchlist","no","0.04443","0.046063","0.045198","0.044284","📉 DOGE -15.9% in 60 min, now $0.04443
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.05234)
+- Sellers outpaced buyers on Hyperliquid by $1.0M in 60 min
+- Open positions up 2.1% on Hyperliquid during the move, down 0.5% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+- About $2.5M of DOGE longs were liquidated in the last 60 min (Bybit $1.8M, OKX $678K)
+- Funding on Hyperliquid -0.0072% per hour, the lowest in 7 days (shorts pay longs)
+Price fell while open positions rose (new positions opening). Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.05284
+Today's low: $0.05234
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:09","ENA","followup","watchlist","no","0.079677","0.083089","0.084079","0.088","📉 ENA down another 5.4% since the alert at 23:05 UTC, now $0.07968
+(-16.1% since the move started at $0.09500)
+
+- Sellers outpaced buyers on Hyperliquid by $317.3K since 23:05 UTC
+- Open positions on Hyperliquid down 0.8% since 23:05 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:09","XRP","followup","watchlist","no","0.658255","0.72165","0.71729","0.73057","📉 XRP down another 4.3% since the follow-up at 23:08 UTC, now $0.6583
+(-15.5% since the move started at $0.7789)
+
+- Sellers outpaced buyers on Hyperliquid by $638.6K since 23:08 UTC
+- Open positions on Hyperliquid down 0.7% since 23:08 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:09","LIT","followup","watchlist","no","1.81735","2.0353","2.0169","2.0601","↩️ LIT has given back 67% of its rise ($1.738 → $1.979), now $1.817
+
+LEVELS
+Move started: $1.738
+Highest in the move: $1.979
+
+Information, not advice."
+"2026-12-04 23:09","UNI","followup","watchlist","no","3.4341","3.6625","3.7022","3.7239","📉 UNI down another 4.4% since the alert at 23:07 UTC, now $3.434
+(-15.5% since the move started at $4.065)
+
+- Sellers outpaced buyers on Hyperliquid by $67.0K since 23:07 UTC
+- Open positions on Hyperliquid down 0.8% since 23:07 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:09","ADA","followup","watchlist","no","0.11247","0.1186","0.118","0.12089","📉 ADA down another 4.8% since the alert at 23:07 UTC, now $0.1125
+(-15.7% since the move started at $0.1334)
+
+- Sellers outpaced buyers on Hyperliquid by $342.5K since 23:07 UTC
+- Open positions on Hyperliquid down 1.5% since 23:07 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:09","XMR","followup","watchlist","no","269.27","274.82","277.55","242.79","📉 XMR down another 6.0% since the alert at 22:49 UTC, now $269.27
+(-13.3% since the move started at $310.61)
+
+- Sellers outpaced buyers on Hyperliquid by $2.2M since 22:49 UTC
+- Open positions on Hyperliquid down 1.2% since 22:49 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:09","NEAR","followup","watchlist","no","2.73155","2.8726","2.7274","2.806","📉 NEAR down another 5.4% since the alert at 23:06 UTC, now $2.732
+(-14.9% since the move started at $3.211)
+
+- Sellers outpaced buyers on Hyperliquid by $2.8M since 23:06 UTC
+- Open positions on Hyperliquid down 1.6% since 23:06 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:09","BNB","followup","watchlist","no","404.585","426.68","425",,"📉 BNB down another 3.6% since the alert at 23:07 UTC, now $404.59
+(-15.2% since the move started at $476.90)
+
+- Sellers outpaced buyers on Hyperliquid by $124.3K since 23:07 UTC
+
+Information, not advice."
+"2026-12-04 23:09","LIT","update","watchlist","no","1.798","2.0353","2.0169","2.0601","📉 LIT -21.0% in 56 min, now $1.798
+
+WHAT'S HAPPENING
+- Price fell below today's low ($2.199)
+- Sellers outpaced buyers on Hyperliquid by $7.0M in 56 min
+- Open positions down 4.7% on Hyperliquid during the move, down 2.8% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0263% per hour, the lowest in 7 days (shorts pay longs)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $2.277
+Today's low: $2.199
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:09","PUMP","followup","watchlist","no","0.001999","0.002174","0.00221","0.002173","📉 PUMP down another 5.9% since the alert at 23:07 UTC, now $0.001999
+(-17.4% since the move started at $0.002419)
+
+- Sellers outpaced buyers on Hyperliquid by $406.7K since 23:07 UTC
+- Open positions on Hyperliquid down 2.2% since 23:07 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:09","STRK","followup","watchlist","no","0.02778","0.0322","0.03548","0.05842","📉 STRK down another 5.3% since the alert at 23:06 UTC, now $0.02778
+(-13.3% since the move started at $0.03204)
+
+- Sellers outpaced buyers on Hyperliquid by $137.2K since 23:06 UTC
+
+Information, not advice."
+"2026-12-04 23:10","BTC","update","channel","no","42939.5","44841","43903","43090","📈 BTC +2.8% in 1 min, now $42,940
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $13.6M in 1 min
@@ -5412,7 +6223,45 @@ Today's high: $53,636
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 23:10","ETH","update","channel","no","1369.65","1407.6","1382",,"📈 ETH +3.3% in 3 min, now $1,370
+"2026-12-04 23:10","XRP","update","watchlist","no","0.67521","0.7262","0.71857","0.73052","📈 XRP +4.3% in 1 min, now $0.6752
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $348.8K in 1 min
+- Funding on Hyperliquid -0.0078% per hour, the lowest in 7 days (shorts pay longs)
+Price rose; open positions barely changed. Sellers outpaced buyers on Hyperliquid even as the price rose.
+
+LEVELS
+Move started: $0.6472
+Today's high: $0.8727
+
+Information, not advice."
+"2026-12-04 23:10","DOGE","update","watchlist","no","0.044786","0.046218","0.045313","0.044314","📈 DOGE +4.0% in 1 min, now $0.04479
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $407.4K in 1 min
+- Open positions down 0.6% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0091% per hour, the lowest in 7 days (shorts pay longs)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.04306
+Today's high: $0.05756
+
+Information, not advice."
+"2026-12-04 23:10","ADA","update","watchlist","no","0.11452","0.11924","0.11825","0.121","📈 ADA +3.7% in 1 min, now $0.1145
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $143.5K in 1 min
+- Open positions down 0.8% on Hyperliquid during the move, down 3.5% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.1104
+Today's high: $0.1429
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:10","ETH","update","channel","no","1369.65","1407.6","1382","1325.6","📈 ETH +3.3% in 3 min, now $1,370
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $11.2M in 3 min
@@ -5426,18 +6275,256 @@ Today's high: $1,627
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-04 23:11","BTC","followup","channel","no","44358.5","44933","43971",,"📈 BTC up another 3.3% since the alert at 23:10 UTC, now $44,359
+"2026-12-04 23:10","BNB","update","watchlist","no","417.795","428.74","426.9",,"📈 BNB +4.5% in 1 min, now $417.80
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $126.0K in 1 min
+- Open positions up 0.7% on Hyperliquid during the move (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $399.95
+Today's high: $526.32
+
+Information, not advice."
+"2026-12-04 23:11","LIT","update","watchlist","no","1.87035","2.0526","2.0248","2.0702","📈 LIT +7.6% in 22 min, now $1.870
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $708.9K in 22 min
+- Open positions down 0.6% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0275% per hour, the lowest in 7 days (shorts pay longs)
+Price rose while open positions fell (positions closing). Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $1.738
+Today's high: $2.540
+
+Information, not advice."
+"2026-12-04 23:11","UNI","update","watchlist","no","3.5317","3.6936","3.7115","3.7299","📈 UNI +4.6% in 2 min, now $3.532
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $129.7K in 2 min
+- Open positions up 1.2% on Hyperliquid during the move, down 4.4% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $3.376
+Today's high: $4.598
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:11","BTC","followup","channel","no","44358.5","44933","43971","43156","📈 BTC up another 3.3% since the alert at 23:10 UTC, now $44,359
 (+6.1% since the move started at $41,790)
 
 - Buyers outpaced sellers on Hyperliquid by $57.8M since 23:10 UTC
 - Open positions on Hyperliquid up 4.5% since 23:10 UTC (new positions opening)
 
 Information, not advice."
-"2026-12-04 23:17","ETH","followup","channel","no","1412.05","1417.7","1381.6",,"📈 ETH up another 3.1% since the alert at 23:10 UTC, now $1,412
+"2026-12-04 23:11","SOL","update","watchlist","no","55.053","56.856","56.197","56.362","📈 SOL +5.8% in 2 min, now $55.05
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $1.2M in 2 min
+- Open positions down 0.7% on Hyperliquid during the move, down 7.8% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0061% per hour, the lowest in 7 days (shorts pay longs)
+Price rose while open positions fell (positions closing). Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $52.02
+Today's high: $69.87
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:11","NEAR","update","watchlist","no","2.85015","2.8944","2.7351","2.8084","📈 NEAR +6.2% in 2 min, now $2.850
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $703.1K in 2 min
+- Open positions down 3.1% on Hyperliquid during the move, down 6.4% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0073% per hour, the lowest in 7 days (shorts pay longs)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $2.683
+Today's high: $3.534
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:11","PUMP","update","watchlist","no","0.002083","0.002184","0.002227","0.002182","📈 PUMP +5.4% in 2 min, now $0.002083
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $614.7K in 2 min
+- Open positions down 4.6% on Hyperliquid during the move (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0028% per hour, the lowest in 7 days (shorts pay longs)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.001976
+Today's high: $0.002672
+
+Information, not advice."
+"2026-12-04 23:11","ENA","update","watchlist","no","0.081972","0.083653","0.084122","0.088532","📈 ENA +5.5% in 2 min, now $0.08197
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $122.3K in 2 min
+- Open positions down 1.8% on Hyperliquid during the move, down 4.8% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- Funding on Hyperliquid -0.0077% per hour, the lowest in 7 days (shorts pay longs)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.07766
+Today's high: $0.1038
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:12","XRP","followup","watchlist","no","0.695655","0.71981","0.72041","0.73244","📈 XRP up another 3.0% since the alert at 23:10 UTC, now $0.6957
+(+7.5% since the move started at $0.6472)
+
+- Buyers outpaced sellers on Hyperliquid by $99.4K since 23:10 UTC
+- Open positions on Hyperliquid down 0.6% since 23:10 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:12","DOGE","followup","watchlist","no","0.046165","0.045994","0.045408","0.044353","📈 DOGE up another 3.1% since the alert at 23:10 UTC, now $0.04617
+(+7.2% since the move started at $0.04306)
+
+- Buyers outpaced sellers on Hyperliquid by $233.5K since 23:10 UTC
+- Open positions on Hyperliquid down 1.1% since 23:10 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:12","STRK","update","watchlist","no","0.02955","0.03229","0.0352","0.05913","📈 STRK +7.0% in 3 min, now $0.02955
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $31.5K in 3 min
+- Open positions down 1.1% on Hyperliquid during the move, down 5.9% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.02762
+Today's high: $0.03651
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:13","ADA","followup","watchlist","no","0.118345","0.11878","0.11883","0.12123","📈 ADA up another 3.3% since the alert at 23:10 UTC, now $0.1183
+(+7.2% since the move started at $0.1104)
+
+- Buyers outpaced sellers on Hyperliquid by $57.1K since 23:10 UTC
+
+Information, not advice."
+"2026-12-04 23:16","HYPE","update","watchlist","no","61.138","61.055","58.489","58.717","📈 HYPE +5.8% in 7 min, now $61.14
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $16.5M in 7 min
+- Open positions up 0.6% on Hyperliquid during the move, down 0.5% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $57.80
+Today's high: $66.07
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:16","LIT","followup","watchlist","no","1.9778","2.0442","2.0136","2.0592","📈 LIT up another 5.7% since the alert at 23:11 UTC, now $1.978
+(+13.8% since the move started at $1.738)
+
+- Buyers outpaced sellers on Hyperliquid by $892.4K since 23:11 UTC
+- Open positions on Hyperliquid down 0.7% since 23:11 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:17","TRUMP","update","watchlist","no","0.69513","0.68143","0.70467","0.73818","📈 TRUMP +9.5% in 7 min, now $0.6951
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $10.3K in 7 min
+- Open positions down 1.9% on Hyperliquid during the move, down 3.3% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.6347
+Today's high: $0.8433
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:17","ETH","followup","channel","no","1412.05","1417.7","1381.6","1324","📈 ETH up another 3.1% since the alert at 23:10 UTC, now $1,412
 (+6.5% since the move started at $1,325)
 
 - Buyers outpaced sellers on Hyperliquid by $9.8M since 23:10 UTC
 - Open positions on Hyperliquid up 1.5% since 23:10 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 23:17","VVV","update","watchlist","no","21.6925","21.766","21.087","23.394","📈 VVV +6.1% in 10 min, now $21.69
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $529.5K in 10 min
+- Open positions down 1.6% on Hyperliquid during the move, down 0.5% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $20.44
+Today's high: $23.51
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:18","UNI","followup","watchlist","no","3.6886","3.7149","3.7166","3.707","📈 UNI up another 4.4% since the alert at 23:11 UTC, now $3.689
+(+9.3% since the move started at $3.376)
+
+- Buyers outpaced sellers on Hyperliquid by $62.4K since 23:11 UTC
+- Open positions on Hyperliquid down 1.8% since 23:11 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:21","XMR","update","watchlist","no","280.885","276.04","279.69","242.31","📈 XMR +6.9% in 12 min, now $280.89
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $299.0K in 12 min
+- Open positions down 0.5% on Hyperliquid during the move, down 1.8% in 1 hour across Bybit and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $262.67
+Today's high: $363.61
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-04 23:23","SOL","followup","watchlist","no","57.2815","57.224","56.909","56.126","📈 SOL up another 4.0% since the alert at 23:11 UTC, now $57.28
+(+10.1% since the move started at $52.02)
+
+- Buyers outpaced sellers on Hyperliquid by $2.6M since 23:11 UTC
+- Open positions on Hyperliquid down 3.1% since 23:11 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:24","PUMP","followup","watchlist","no","0.002194","0.002216","0.002255","0.002175","📈 PUMP up another 5.3% since the alert at 23:11 UTC, now $0.002194
+(+11.0% since the move started at $0.001976)
+
+- Buyers outpaced sellers on Hyperliquid by $918.9K since 23:11 UTC
+- Open positions on Hyperliquid up 4.5% since 23:11 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 23:24","BNB","followup","watchlist","no","430.385","431.18","430.57",,"📈 BNB up another 3.0% since the alert at 23:10 UTC, now $430.39
+(+7.6% since the move started at $399.95)
+
+- Buyers outpaced sellers on Hyperliquid by $688.1K since 23:10 UTC
+
+Information, not advice."
+"2026-12-04 23:24","ADA","followup","watchlist","no","0.12212","0.12012","0.12026","0.1207","📈 ADA up another 3.2% since the follow-up at 23:13 UTC, now $0.1221
+(+10.6% since the move started at $0.1104)
+
+- Buyers outpaced sellers on Hyperliquid by $143.7K since 23:13 UTC
+
+Information, not advice."
+"2026-12-04 23:25","ALGO","followup","watchlist","no","0.096706","0.10182","0.10243",,"📈 ALGO up another 3.9% since the alert at 23:17 UTC, now $0.09671
+(+9.5% since the move started at $0.08831)
+
+- Buyers outpaced sellers on Hyperliquid by $20.0K since 23:17 UTC
+
+Information, not advice."
+"2026-12-04 23:26","STRK","followup","watchlist","no","0.0311","0.03396","0.03573",,"📈 STRK up another 5.2% since the alert at 23:12 UTC, now $0.03110
+(+12.6% since the move started at $0.02762)
+
+- Buyers outpaced sellers on Hyperliquid by $36.0K since 23:12 UTC
+- Open positions on Hyperliquid down 1.0% since 23:12 UTC (positions closing)
+
+Information, not advice."
+"2026-12-04 23:31","XRP","followup","watchlist","no","0.717825","0.72948","0.72846",,"📈 XRP up another 3.2% since the follow-up at 23:12 UTC, now $0.7178
+(+10.9% since the move started at $0.6472)
+
+- Buyers outpaced sellers on Hyperliquid by $871.3K since 23:12 UTC
+- Open positions on Hyperliquid down 1.8% since 23:12 UTC (positions closing)
 
 Information, not advice."
 "2026-12-04 23:38","BTC","followup","channel","no","45532.5","44901","44251",,"📈 BTC up another 2.6% since the follow-up at 23:11 UTC, now $45,533
@@ -5445,6 +6532,12 @@ Information, not advice."
 
 - Buyers outpaced sellers on Hyperliquid by $90.7M since 23:11 UTC
 - Open positions on Hyperliquid up 2.9% since 23:11 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-04 23:38","ALGO","followup","watchlist","no","0.100465","0.10011","0.10306",,"📈 ALGO up another 3.9% since the follow-up at 23:25 UTC, now $0.1005
+(+13.8% since the move started at $0.08831)
+
+- Buyers outpaced sellers on Hyperliquid by $27.1K since 23:25 UTC
 
 Information, not advice."
 "2026-12-05 00:00","BTC","playout","channel","no","45499",,,,"⏱ 24 hours later: BTC $45,491, −13.8% since this update ($52,755).
@@ -5792,7 +6885,7 @@ Information, not advice."
 - Open positions on Hyperliquid up 1.8% since 16:58 UTC (new positions opening)
 
 Information, not advice."
-"2026-12-05 18:31","ETH","update","channel","yes","1330.95","1317",,,"📉 ETH -3.4% in 44 min, now $1,331
+"2026-12-05 18:31","ETH","update","channel","yes","1330.95","1317","1342",,"📉 ETH -3.4% in 44 min, now $1,331
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $21.8M in 44 min
@@ -5806,7 +6899,7 @@ Today's low: $1,243
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-05 18:31","BTC","update","channel","no","43806.5","43325",,,"📉 BTC -2.7% in 44 min, now $43,807
+"2026-12-05 18:31","BTC","update","channel","no","43806.5","43325","43717",,"📉 BTC -2.7% in 44 min, now $43,807
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $52.0M in 44 min
