@@ -9305,7 +9305,7 @@ Today's low: $0.08919
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-05 18:26","XPL","followup","watchlist","no","0.025722","0.024952","0.025263",,"📉 XPL down another 3.7% since the alert at 18:07 UTC, now $0.02572
+"2026-12-05 18:26","XPL","followup","watchlist","no","0.025722","0.024952","0.025263","0.025034","📉 XPL down another 3.7% since the alert at 18:07 UTC, now $0.02572
 (-7.3% since the move started at $0.02775)
 
 - Sellers outpaced buyers on Hyperliquid by $10.3K since 18:07 UTC
@@ -9339,7 +9339,7 @@ Today's low: $40,786
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-05 18:45","AVAX","extra","watchlist","no","5.2842","5.241","5.3566",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-05 18:45","AVAX","extra","watchlist","no","5.2842","5.241","5.3566","5.6733","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 AVAX -3.1% in 58 min, now $5.284
 
@@ -9354,7 +9354,7 @@ Today's low: $5.008
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-05 18:47","TAO","extra","watchlist","no","139.975","139.76","144.02",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-05 18:47","TAO","extra","watchlist","no","139.975","139.76","144.02","155.34","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 TAO -3.5% in 60 min, now $139.98
 
@@ -9384,14 +9384,14 @@ Today's low: $237.53
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-05 19:16","XPL","followup","watchlist","no","0.024722","0.025018","0.024641",,"📉 XPL down another 3.9% since the follow-up at 18:26 UTC, now $0.02472
+"2026-12-05 19:16","XPL","followup","watchlist","no","0.024722","0.025018","0.024641","0.024461","📉 XPL down another 3.9% since the follow-up at 18:26 UTC, now $0.02472
 (-10.9% since the move started at $0.02775)
 
 - Sellers outpaced buyers on Hyperliquid by $57.7K since 18:26 UTC
 - Open positions on Hyperliquid down 0.5% since 18:26 UTC (positions closing)
 
 Information, not advice."
-"2026-12-05 19:24","XRP","extra","watchlist","no","0.728545","0.73002","0.72844","0.76609","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-05 19:24","XRP","extra","watchlist","no","0.728545","0.73002","0.72844","0.76679","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 XRP -2.0% in 58 min, now $0.7285
 
@@ -9406,7 +9406,7 @@ Today's low: $0.6993
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-05 19:25","AVAX","followup","watchlist","no","5.2523","5.3279","5.2792",,"↩️ AVAX has given back 75% of its rise ($5.188 → $5.451), now $5.252
+"2026-12-05 19:25","AVAX","followup","watchlist","no","5.2523","5.3279","5.2792","5.6662","↩️ AVAX has given back 75% of its rise ($5.188 → $5.451), now $5.252
 
 LEVELS
 Move started: $5.188
@@ -9435,14 +9435,14 @@ Move started: $411.15
 Highest in the move: $435.24
 
 Information, not advice."
-"2026-12-05 19:41","ADA","followup","watchlist","no","0.119155","0.12142","0.12099",,"↩️ ADA has given back 61% of its rise ($0.1158 → $0.1244), now $0.1192
+"2026-12-05 19:41","ADA","followup","watchlist","no","0.119155","0.12142","0.12099","0.1287","↩️ ADA has given back 61% of its rise ($0.1158 → $0.1244), now $0.1192
 
 LEVELS
 Move started: $0.1158
 Highest in the move: $0.1244
 
 Information, not advice."
-"2026-12-05 19:41","SUI","followup","watchlist","no","0.54535","0.55817","0.55574",,"↩️ SUI has given back 60% of its rise ($0.5286 → $0.5706), now $0.5454
+"2026-12-05 19:41","SUI","followup","watchlist","no","0.54535","0.55817","0.55574","0.58945","↩️ SUI has given back 60% of its rise ($0.5286 → $0.5706), now $0.5454
 
 LEVELS
 Move started: $0.5286
@@ -9454,6 +9454,13 @@ Information, not advice."
 LEVELS
 Move started: $6.943
 Highest in the move: $7.428
+
+Information, not advice."
+"2026-12-05 20:21","ALGO","followup","watchlist","no","0.12849","0.13406","0.12944",,"↩️ ALGO has given back 60% of its drop ($0.1333 → $0.1212), now $0.1285
+
+LEVELS
+Move started: $0.1333
+Lowest in the move: $0.1212
 
 Information, not advice."
 "2026-12-06 00:10","BTC","playout","channel","no","43200",,,,"⏱ 24 hours later: BTC $43,208, −3.4% since this update ($44,743).
@@ -9546,7 +9553,7 @@ Move started: $1,453
 Lowest in the move: $1,408
 
 Information, not advice."
-"2026-12-06 15:27","BTC","followup","channel","no","46676.5","46838",,,"↩️ BTC has given back 60% of its drop ($47,300 → $45,734), now $46,677
+"2026-12-06 15:27","BTC","followup","channel","no","46676.5","46838","46001",,"↩️ BTC has given back 60% of its drop ($47,300 → $45,734), now $46,677
 
 LEVELS
 Move started: $47,300
