@@ -9463,7 +9463,7 @@ Move started: $0.1333
 Lowest in the move: $0.1212
 
 Information, not advice."
-"2026-12-05 21:08","XPL","extra","watchlist","no","0.02433","0.025153","0.023976",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-05 21:08","XPL","extra","watchlist","no","0.02433","0.025153","0.023976","0.024558","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 XPL -3.3% in 49 min, now $0.02433
 
@@ -9494,7 +9494,7 @@ Today's high: $0.05046
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-05 21:19","ALGO","update","watchlist","no","0.134695","0.13258","0.12735",,"📈 ALGO +5.6% in 35 min, now $0.1347
+"2026-12-05 21:19","ALGO","update","watchlist","no","0.134695","0.13258","0.12735","0.13067","📈 ALGO +5.6% in 35 min, now $0.1347
 
 WHAT'S HAPPENING
 - Price broke above today's high ($0.1334)
@@ -9522,7 +9522,7 @@ Move started: $33.24
 Lowest in the move: $31.70
 
 Information, not advice."
-"2026-12-05 21:36","STRK","update","watchlist","no","0.05087","0.05847","0.06937",,"📈 STRK up another 7.1% since the alert at 18:16 UTC, now $0.05087
+"2026-12-05 21:36","STRK","update","watchlist","no","0.05087","0.05847","0.06937","0.06244","📈 STRK up another 7.1% since the alert at 18:16 UTC, now $0.05087
 (+14.2% since the move started at $0.04455)
 
 Information, not advice."
@@ -9537,6 +9537,20 @@ Price rose; open positions barely changed. Buyers outpaced sellers on Hyperliqui
 LEVELS
 Move started: $0.09866
 Today's high: $0.1040
+
+Information, not advice."
+"2026-12-05 22:10","STRK","followup","watchlist","no","0.0544","0.05871","0.06132","0.06114","📈 STRK up another 6.9% since the alert at 21:36 UTC, now $0.05440
+(+22.1% since the move started at $0.04455)
+
+- Buyers outpaced sellers on Hyperliquid by $724.8K since 21:36 UTC
+- Open positions on Hyperliquid down 0.9% since 21:36 UTC (positions closing)
+
+Information, not advice."
+"2026-12-05 22:30","STRK","followup","watchlist","no","0.05875","0.05859","0.06197",,"📈 STRK up another 8.0% since the follow-up at 22:10 UTC, now $0.05875
+(+31.9% since the move started at $0.04455)
+
+- Buyers outpaced sellers on Hyperliquid by $1.5M since 22:10 UTC
+- Open positions on Hyperliquid up 10.9% since 22:10 UTC (new positions opening)
 
 Information, not advice."
 "2026-12-06 00:10","BTC","playout","channel","no","43200",,,,"⏱ 24 hours later: BTC $43,208, −3.4% since this update ($44,743).
