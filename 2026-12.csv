@@ -9658,7 +9658,7 @@ Information, not advice."
 The move started at $0.04748; the price is now below that.
 
 Information, not advice."
-"2026-12-06 00:21","XPL","followup","watchlist","no","0.024411","0.024153","0.024207","0.023376","↩️ XPL has given back 60% of its rise ($0.02412 → $0.02485), now $0.02441
+"2026-12-06 00:21","XPL","followup","watchlist","no","0.024411","0.024153","0.024207","0.023368","↩️ XPL has given back 60% of its rise ($0.02412 → $0.02485), now $0.02441
 
 LEVELS
 Move started: $0.02412
@@ -9697,6 +9697,45 @@ Data: Coinalyze
 Information, not advice."
 "2026-12-06 02:00","BTC","playout","channel","no","43542",,,,"⏱ 24 hours later: BTC $43,539, +1.0% since this update ($43,118).
 The move started at $44,798; the price is now below that.
+
+Information, not advice."
+"2026-12-06 02:05","STRK","update","watchlist","no","0.06325","0.06452","0.05925","0.054","📉 STRK -10.1% in 39 min, now $0.06325
+
+WHAT'S HAPPENING
+- Open positions up 2.5% on Hyperliquid during the move, up 1.5% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price fell while open positions rose (new positions opening). Buying vs selling isn't clear (Tell missed part of the move).
+
+LEVELS
+Move started: $0.07035
+Today's low: $0.05928
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 02:14","STRK","followup","watchlist","no","0.05822","0.06469","0.05986","0.05423","📉 STRK down another 8.0% since the alert at 02:05 UTC, now $0.05822
+(-17.2% since the move started at $0.07035)
+
+- Buyers outpaced sellers on Hyperliquid by $366.4K since 02:05 UTC
+- Open positions on Hyperliquid down 3.3% since 02:05 UTC (positions closing)
+
+Information, not advice."
+"2026-12-06 02:18","STRK","update","watchlist","no","0.05856","0.06446","0.06022","0.05486","📈 STRK +7.3% in 2 min, now $0.05856
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $392.3K in 2 min
+- Open positions down 2.8% on Hyperliquid during the move, down 2.9% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.05457
+Today's high: $0.07047
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 02:26","STRK","followup","watchlist","no","0.06285","0.06439","0.06136",,"📈 STRK up another 7.3% since the alert at 02:18 UTC, now $0.06285
+(+15.2% since the move started at $0.05457)
+
+- Sellers outpaced buyers on Hyperliquid by $76.8K since 02:18 UTC
+- Open positions on Hyperliquid up 5.0% since 02:18 UTC (new positions opening)
 
 Information, not advice."
 "2026-12-06 09:54","BTC","update","channel","no","44805.5","44894","45996",,"📈 BTC +2.6% in 50 min, now $44,806
