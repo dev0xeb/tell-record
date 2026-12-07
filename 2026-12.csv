@@ -9994,7 +9994,7 @@ Today's low: $0.05447
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-06 10:39","ARB","extra","watchlist","no","0.10872","0.11378","0.11648",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-06 10:39","ARB","extra","watchlist","no","0.10872","0.11378","0.11648","0.10683","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📈 ARB +3.9% in 51 min, now $0.1087
 
@@ -10023,7 +10023,7 @@ Today's low: $0.05447
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-06 11:24","WLFI","extra","watchlist","no","0.007449","0.007432","0.007618","0.007404","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-06 11:24","WLFI","extra","watchlist","no","0.007449","0.007432","0.007618","0.007363","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 WLFI -6.8% in 31 min, now $0.007449
 
@@ -10051,11 +10051,86 @@ Today's high: $0.02492
 
 Data: Coinalyze
 Information, not advice."
+"2026-12-06 11:57","STRK","followup","watchlist","no","0.06731","0.06227","0.06745","0.05439","↩️ STRK has given back 68% of its drop ($0.07003 → $0.06140), now $0.06731
+
+LEVELS
+Move started: $0.07003
+Lowest in the move: $0.06140
+
+Information, not advice."
+"2026-12-06 11:58","STRK","update","watchlist","no","0.06756","0.06317","0.06864","0.05455","📈 STRK +10.0% in 14 min, now $0.06756
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $327.0K in 14 min
+- Open positions down 0.9% on Hyperliquid during the move, down 0.7% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.06140
+Today's high: $0.07047
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:03","XPL","followup","watchlist","no","0.024434","0.025849","0.02678",,"↩️ XPL has given back 80% of its rise ($0.02416 → $0.02556), now $0.02443
+
+LEVELS
+Move started: $0.02416
+Highest in the move: $0.02556
+
+Information, not advice."
+"2026-12-06 12:28","AAVE","extra","watchlist","no","84.3965","83.188","84.248",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 AAVE +3.2% in 32 min, now $84.40
+
+WHAT'S HAPPENING
+- Price broke above today's high ($82.65)
+- Buyers outpaced sellers on Hyperliquid by $117.7K in 32 min
+- Open positions down 1.9% on Hyperliquid during the move, up 0.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $81.82
+Today's high: $82.65
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:30","XRP","extra","watchlist","no","0.762105","0.77394","0.78285",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 XRP +2.3% in 28 min, now $0.7621
+
+WHAT'S HAPPENING
+- Price broke above today's high ($0.7553)
+- Buyers outpaced sellers on Hyperliquid by $1.0M in 28 min
+- Open positions down 1.5% on Hyperliquid during the move, down 0.4% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.7448
+Today's high: $0.7553
+
+Data: Coinalyze
+Information, not advice."
 "2026-12-06 12:31","BTC","followup","channel","no","45991","46653","46821",,"📈 BTC up another 2.6% since the alert at 09:54 UTC, now $45,991
 (+5.3% since the move started at $43,673)
 
 - Open positions on Hyperliquid up 2.7% since 09:54 UTC (new positions opening)
 
+Information, not advice."
+"2026-12-06 12:31","kPEPE","extra","watchlist","no","0.003351","0.003452","0.003572",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 kPEPE +3.6% in 52 min, now $0.003351
+
+WHAT'S HAPPENING
+- Price broke above today's high ($0.003261)
+- Buyers outpaced sellers on Hyperliquid by $303.1K in 52 min
+- Open positions down 2.5% on Hyperliquid during the move, down 2.7% in 1 hour across Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.003234
+Today's high: $0.003261
+
+Data: Coinalyze
 Information, not advice."
 "2026-12-06 12:31","ETH","update","channel","no","1444.25","1431","1455",,"📈 ETH +3.0% in 29 min, now $1,444
 
@@ -10072,12 +10147,218 @@ Today's high: $1,422
 
 Data: Coinalyze
 Information, not advice."
+"2026-12-06 12:31","XRP","update","watchlist","no","0.77232","0.77429","0.7833",,"📈 XRP +3.7% in 29 min, now $0.7723
+
+WHAT'S HAPPENING
+- Price broke above today's high ($0.7553)
+- Buyers outpaced sellers on Hyperliquid by $1.2M in 29 min
+- Open positions down 1.5% on Hyperliquid during the move, down 0.4% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.7448
+Today's high: $0.7553
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:31","AVAX","extra","watchlist","no","5.646","5.6335","5.7476",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 AVAX +2.7% in 29 min, now $5.646
+
+WHAT'S HAPPENING
+- Price broke above today's high ($5.542)
+- Buyers outpaced sellers on Hyperliquid by $59.0K in 29 min
+- Open positions up 0.7% on Hyperliquid during the move, up 0.0% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $5.496
+Today's high: $5.542
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:33","kPEPE","update","watchlist","no","0.003404","0.003489","0.00359",,"📈 kPEPE +5.3% in 54 min, now $0.003404
+
+WHAT'S HAPPENING
+- Price broke above today's high ($0.003261)
+- Buyers outpaced sellers on Hyperliquid by $338.5K in 54 min
+- Open positions down 2.1% on Hyperliquid during the move, down 2.7% in 1 hour across Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.003234
+Today's high: $0.003261
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:34","STRK","update","watchlist","no","0.06618","0.06733","0.06527",,"📉 STRK -8.7% in 3 min, now $0.06618
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $163.3K in 3 min
+- Open positions down 0.6% on Hyperliquid during the move, down 0.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.07245
+Today's low: $0.05447
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:34","DOGE","update","watchlist","no","0.048595","0.048512","0.04954",,"📈 DOGE +4.2% in 55 min, now $0.04860
+
+WHAT'S HAPPENING
+- Price broke above today's high ($0.04693)
+- Buyers outpaced sellers on Hyperliquid by $379.5K in 55 min
+Price rose; open positions barely changed. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.04665
+Today's high: $0.04693
+
+Information, not advice."
+"2026-12-06 12:34","ADA","extra","watchlist","no","0.1272","0.12681","0.13031",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 ADA +2.7% in 32 min, now $0.1272
+
+WHAT'S HAPPENING
+- Price broke above today's high ($0.1250)
+- Buyers outpaced sellers on Hyperliquid by $64.8K in 32 min
+- Open positions down 0.5% on Hyperliquid during the move, up 1.2% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.1239
+Today's high: $0.1250
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:36","FARTCOIN","extra","watchlist","no","0.06","0.05883","0.0608",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 FARTCOIN +4.0% in 40 min, now $0.06000
+
+WHAT'S HAPPENING
+- Price broke above today's high ($0.05855)
+- Buyers outpaced sellers on Hyperliquid by $48.8K in 40 min
+- Open positions up 1.2% on Hyperliquid during the move, up 0.3% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.05771
+Today's high: $0.05855
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:36","UNI","extra","watchlist","no","4.03105","3.9873","4.0761",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 UNI +3.6% in 34 min, now $4.031
+
+WHAT'S HAPPENING
+- Price broke above today's high ($3.940)
+- Buyers outpaced sellers on Hyperliquid by $110.1K in 34 min
+- Open positions down 0.7% on Hyperliquid during the move, up 0.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $3.891
+Today's high: $3.940
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:37","AAVE","update","watchlist","no","85.6555","82.603","84.543",,"📈 AAVE +4.7% in 41 min, now $85.66
+
+WHAT'S HAPPENING
+- Price broke above today's high ($82.65)
+- Buyers outpaced sellers on Hyperliquid by $208.2K in 41 min
+- Open positions down 2.3% on Hyperliquid during the move, down 0.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $81.82
+Today's high: $82.65
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:39","SUI","extra","watchlist","no","0.59812","0.58914","0.60112",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 SUI +3.5% in 60 min, now $0.5981
+
+WHAT'S HAPPENING
+- Price broke above today's high ($0.5829)
+- Buyers outpaced sellers on Hyperliquid by $219.0K in 60 min
+- Open positions down 0.6% on Hyperliquid during the move, up 0.3% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.5778
+Today's high: $0.5829
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:39","ARB","extra","watchlist","no","0.11709","0.11609","0.11398",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 ARB +4.4% in 48 min, now $0.1171
+
+WHAT'S HAPPENING
+- Price broke above today's high ($0.1151)
+- Buyers outpaced sellers on Hyperliquid by $208.3K in 48 min
+- Open positions up 1.9% on Hyperliquid during the move, up 1.0% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.1121
+Today's high: $0.1151
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:40","LTC","extra","watchlist","no","33.898","33.135","34.181",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📈 LTC +3.2% in 38 min, now $33.90
+
+WHAT'S HAPPENING
+- Price broke above today's high ($33.32)
+- Buyers outpaced sellers on Hyperliquid by $93.7K in 38 min
+- Open positions up 1.3% on Hyperliquid during the move, up 0.2% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $32.84
+Today's high: $33.32
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-06 12:40","BNB","update","watchlist","no","461.125","449.07","460.18",,"📈 BNB +4.4% in 38 min, now $461.13
+
+WHAT'S HAPPENING
+- Price broke above today's high ($446.32)
+- Buyers outpaced sellers on Hyperliquid by $148.1K in 38 min
+Price rose; open positions barely changed. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $441.63
+Today's high: $446.32
+
+Information, not advice."
 "2026-12-06 12:42","BTC","followup","channel","no","47293","45830","46672",,"📈 BTC up another 2.8% since the follow-up at 12:31 UTC, now $47,293
 (+8.3% since the move started at $43,673)
 
 - Buyers outpaced sellers on Hyperliquid by $39.4M since 12:31 UTC
 - Open positions on Hyperliquid down 1.0% since 12:31 UTC (positions closing)
 
+Information, not advice."
+"2026-12-06 12:42","SOL","update","watchlist","no","61.9995","60.255","62.641",,"📈 SOL +3.5% in 40 min, now $62.00
+
+WHAT'S HAPPENING
+- Price broke above today's high ($60.29)
+- Buyers outpaced sellers on Hyperliquid by $7.2M in 40 min
+- Open positions up 0.8% on Hyperliquid during the move, up 0.2% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+- About $775K of SOL shorts were liquidated in the last 40 min (OKX $424K, Bybit $351K)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $59.89
+Today's high: $60.29
+
+Data: Coinalyze
 Information, not advice."
 "2026-12-06 13:35","ETH","followup","channel","no","1422.15","1435.7","1443.5",,"↩️ ETH has given back 61% of its rise ($1,402 → $1,453), now $1,422
 
