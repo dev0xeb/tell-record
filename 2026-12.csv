@@ -11420,6 +11420,27 @@ Information, not advice."
 The rise started at $0.09839; the price is now back below that, so the whole rise has been reversed.
 
 Information, not advice."
+"2026-12-13 05:01","AAVE","update","watchlist","no","92.0005","93.423","90.727","90.786","📈 AAVE +3.1% in 60 min, now $92.00
+
+WHAT'S HAPPENING
+- Price broke above today's high ($90.32)
+- Buyers outpaced sellers on Hyperliquid by $382.9K in 60 min
+- Open positions down 1.4% on Hyperliquid during the move, down 0.9% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $89.22
+Today's high: $90.32
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-13 05:30","AAVE","followup","watchlist","no","94.6165","92.656","91.102",,"📈 AAVE up another 2.8% since the alert at 05:01 UTC, now $94.62
+(+6.0% since the move started at $89.22)
+
+- Buyers outpaced sellers on Hyperliquid by $352.5K since 05:01 UTC
+- Open positions on Hyperliquid down 5.8% since 05:01 UTC (positions closing)
+
+Information, not advice."
 "2026-12-14 02:42","ETH","update","channel","yes","1485.85","1471",,,"📈 ETH +2.0% in 39 min, now $1,486
 
 WHAT'S HAPPENING
@@ -11434,7 +11455,7 @@ Today's high: $1,484
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-14 03:27","ETH","followup","channel","no","1468.95",,,,"↩️ ETH has given back 61% of its rise ($1,457 → $1,488), now $1,469
+"2026-12-14 03:27","ETH","followup","channel","no","1468.95","1470",,,"↩️ ETH has given back 61% of its rise ($1,457 → $1,488), now $1,469
 
 LEVELS
 Move started: $1,457
