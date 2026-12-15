@@ -11477,7 +11477,7 @@ Today's low: $1,444
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-14 20:25","XMR","update","watchlist","no","351.04","353.38","351.37","355.64","📉 XMR -3.4% in 35 min, now $351.04
+"2026-12-14 20:25","XMR","update","watchlist","no","351.04","353.38","351.37","352.98","📉 XMR -3.4% in 35 min, now $351.04
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $432.6K in 35 min
@@ -11491,7 +11491,7 @@ Today's low: $335.60
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-14 20:27","ZEC","update","watchlist","no","664.015","659.63","629.22",,"📉 ZEC -4.0% in 44 min, now $664.02
+"2026-12-14 20:27","ZEC","update","watchlist","no","664.015","659.63","629.22","632.69","📉 ZEC -4.0% in 44 min, now $664.02
 
 WHAT'S HAPPENING
 - Price fell below today's low ($682.64)
@@ -11505,6 +11505,27 @@ Move started: $691.79
 Today's low: $682.64
 
 Data: Coinalyze
+Information, not advice."
+"2026-12-14 21:01","XRP","update","watchlist","no","0.752645","0.76","0.74752","0.75535","📉 XRP -2.0% in 60 min, now $0.7526
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.7609)
+- Sellers outpaced buyers on Hyperliquid by $1.6M in 60 min
+- Open positions down 0.7% on Hyperliquid during the move, down 0.2% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.7683
+Today's low: $0.7609
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-14 21:34","XMR","followup","watchlist","no","357.28","350.37","342.99",,"↩️ XMR has given back 60% of its drop ($363.46 → $348.01), now $357.28
+
+LEVELS
+Move started: $363.46
+Lowest in the move: $348.01
+
 Information, not advice."
 "2026-12-14 22:33","ETH","update","channel","no","1405.05","1383.9","1390.6",,"📉 ETH down another 2.5% since the alert at 16:48 UTC, now $1,405
 (-4.1% since the move started at $1,465)
