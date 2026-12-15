@@ -11520,7 +11520,7 @@ Today's low: $0.7609
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-14 21:34","XMR","followup","watchlist","no","357.28","350.37","342.99",,"↩️ XMR has given back 60% of its drop ($363.46 → $348.01), now $357.28
+"2026-12-14 21:34","XMR","followup","watchlist","no","357.28","350.37","342.99","351.18","↩️ XMR has given back 60% of its drop ($363.46 → $348.01), now $357.28
 
 LEVELS
 Move started: $363.46
@@ -11529,6 +11529,17 @@ Lowest in the move: $348.01
 Information, not advice."
 "2026-12-14 22:33","ETH","update","channel","no","1405.05","1383.9","1390.6",,"📉 ETH down another 2.5% since the alert at 16:48 UTC, now $1,405
 (-4.1% since the move started at $1,465)
+
+Information, not advice."
+"2026-12-14 22:33","ZEC","followup","watchlist","no","636.73","630.47","630.5",,"📉 ZEC down another 4.1% since the alert at 20:27 UTC, now $636.73
+(-8.0% since the move started at $691.79)
+
+Information, not advice."
+"2026-12-14 22:33","ZEC","followup","watchlist","no","612.34","630.47","630.5",,"📉 ZEC down another 3.8% since the follow-up at 22:33 UTC, now $612.34
+(-11.5% since the move started at $691.79)
+
+- Sellers outpaced buyers on Hyperliquid by $12.5M since 22:33 UTC
+- Open positions on Hyperliquid down 4.4% since 22:33 UTC (positions closing)
 
 Information, not advice."
 "2026-12-14 22:33","BTC","update","channel","yes","45739","45647","45562",,"📉 BTC -1.7% in 43 min, now $45,739
@@ -11543,6 +11554,49 @@ Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
 LEVELS
 Move started: $46,514
 Today's low: $46,123
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-14 22:33","SOL","update","watchlist","no","55.255","55.556","55.474",,"📉 SOL -2.4% in 31 min, now $55.26
+
+WHAT'S HAPPENING
+- Price fell below today's low ($55.88)
+- Sellers outpaced buyers on Hyperliquid by $9.2M in 31 min
+- Open positions down 0.6% on Hyperliquid during the move, down 0.6% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $952K of SOL longs were liquidated on Bybit in the last 31 min
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $56.61
+Today's low: $55.88
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-14 22:35","NEAR","update","watchlist","no","2.27635","2.2842","2.2723",,"📉 NEAR -2.9% in 50 min, now $2.276
+
+WHAT'S HAPPENING
+- Price fell below today's low ($2.308)
+- Sellers outpaced buyers on Hyperliquid by $1.3M in 50 min
+- Open positions down 0.7% on Hyperliquid during the move, down 1.2% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $358K of NEAR longs were liquidated on Bybit in the last 50 min
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $2.345
+Today's low: $2.308
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-14 22:36","ZEC","update","watchlist","no","639.245","626.31","629.59",,"📈 ZEC +4.5% in 3 min, now $639.25
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $2.4M in 3 min
+- Open positions down 3.0% on Hyperliquid during the move, down 3.8% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $611.67
+Today's high: $730.11
 
 Data: Coinalyze
 Information, not advice."
