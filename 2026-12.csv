@@ -11527,22 +11527,22 @@ Move started: $363.46
 Lowest in the move: $348.01
 
 Information, not advice."
-"2026-12-14 22:33","ETH","update","channel","no","1405.05","1383.9","1390.6",,"📉 ETH down another 2.5% since the alert at 16:48 UTC, now $1,405
+"2026-12-14 22:33","ETH","update","channel","no","1405.05","1383.9","1390.6","1403.2","📉 ETH down another 2.5% since the alert at 16:48 UTC, now $1,405
 (-4.1% since the move started at $1,465)
 
 Information, not advice."
-"2026-12-14 22:33","ZEC","followup","watchlist","no","636.73","630.47","630.5",,"📉 ZEC down another 4.1% since the alert at 20:27 UTC, now $636.73
+"2026-12-14 22:33","ZEC","followup","watchlist","no","636.73","630.47","630.5","629.39","📉 ZEC down another 4.1% since the alert at 20:27 UTC, now $636.73
 (-8.0% since the move started at $691.79)
 
 Information, not advice."
-"2026-12-14 22:33","ZEC","followup","watchlist","no","612.34","630.47","630.5",,"📉 ZEC down another 3.8% since the follow-up at 22:33 UTC, now $612.34
+"2026-12-14 22:33","ZEC","followup","watchlist","no","612.34","630.47","630.5","629.39","📉 ZEC down another 3.8% since the follow-up at 22:33 UTC, now $612.34
 (-11.5% since the move started at $691.79)
 
 - Sellers outpaced buyers on Hyperliquid by $12.5M since 22:33 UTC
 - Open positions on Hyperliquid down 4.4% since 22:33 UTC (positions closing)
 
 Information, not advice."
-"2026-12-14 22:33","BTC","update","channel","yes","45739","45647","45562",,"📉 BTC -1.7% in 43 min, now $45,739
+"2026-12-14 22:33","BTC","update","channel","yes","45739","45647","45562","45192","📉 BTC -1.7% in 43 min, now $45,739
 
 WHAT'S HAPPENING
 - Price fell below today's low ($46,123)
@@ -11557,7 +11557,7 @@ Today's low: $46,123
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-14 22:33","SOL","update","watchlist","no","55.255","55.556","55.474",,"📉 SOL -2.4% in 31 min, now $55.26
+"2026-12-14 22:33","SOL","update","watchlist","no","55.255","55.556","55.474","55.654","📉 SOL -2.4% in 31 min, now $55.26
 
 WHAT'S HAPPENING
 - Price fell below today's low ($55.88)
@@ -11572,7 +11572,7 @@ Today's low: $55.88
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-14 22:35","NEAR","update","watchlist","no","2.27635","2.2842","2.2723",,"📉 NEAR -2.9% in 50 min, now $2.276
+"2026-12-14 22:35","NEAR","update","watchlist","no","2.27635","2.2842","2.2723","2.3375","📉 NEAR -2.9% in 50 min, now $2.276
 
 WHAT'S HAPPENING
 - Price fell below today's low ($2.308)
@@ -11587,7 +11587,7 @@ Today's low: $2.308
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-14 22:36","ZEC","update","watchlist","no","639.245","626.31","629.59",,"📈 ZEC +4.5% in 3 min, now $639.25
+"2026-12-14 22:36","ZEC","update","watchlist","no","639.245","626.31","629.59","626.71","📈 ZEC +4.5% in 3 min, now $639.25
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $2.4M in 3 min
@@ -11600,12 +11600,28 @@ Today's high: $730.11
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-14 22:46","ETH","followup","channel","no","1381.85","1385.7","1386.2",,"📉 ETH down another 1.7% since the alert at 22:33 UTC, now $1,382
+"2026-12-14 22:46","ETH","followup","channel","no","1381.85","1385.7","1386.2","1398.2","📉 ETH down another 1.7% since the alert at 22:33 UTC, now $1,382
 (-5.7% since the move started at $1,465)
 
 - Sellers outpaced buyers on Hyperliquid by $16.8M since 22:33 UTC
 - Open positions on Hyperliquid down 2.0% since 22:33 UTC (positions closing)
 
+Information, not advice."
+"2026-12-14 23:02","ZEC","update","watchlist","no","622.925","634.01","623.4","630.05","📉 ZEC -5.7% in 52 min, now $622.93
+
+WHAT'S HAPPENING
+- Price fell below today's low ($651.90)
+- Sellers outpaced buyers on Hyperliquid by $12.7M in 52 min
+- Open positions down 3.4% on Hyperliquid during the move, down 2.4% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $1.5M of ZEC longs were liquidated on Bybit in the last 52 min
+- Funding on Hyperliquid -0.0028% per hour, the lowest in 7 days (shorts pay longs)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $660.40
+Today's low: $651.90
+
+Data: Coinalyze
 Information, not advice."
 "2026-12-14 23:45","BTC","update","channel","yes","45737.5","45742","45180",,"📈 BTC +1.6% in 57 min, now $45,738
 
