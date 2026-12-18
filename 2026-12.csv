@@ -12274,7 +12274,7 @@ Today's high: $0.1094
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-17 10:31","BTC","update","channel","yes","45657.5","45662","45221",,"📈 BTC +1.7% in 30 min, now $45,658
+"2026-12-17 10:31","BTC","update","channel","yes","45657.5","45662","45221","44327","📈 BTC +1.7% in 30 min, now $45,658
 
 WHAT'S HAPPENING
 - Price broke above today's high ($45,378)
@@ -12288,7 +12288,7 @@ Today's high: $45,378
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-17 11:06","ETH","update","channel","no","1433.95","1433.3","1479.3",,"📈 ETH +1.7% in 58 min, now $1,434
+"2026-12-17 11:06","ETH","update","channel","no","1433.95","1433.3","1479.3","1442.9","📈 ETH +1.7% in 58 min, now $1,434
 
 WHAT'S HAPPENING
 - Price broke above today's high ($1,416)
@@ -12302,6 +12302,10 @@ Move started: $1,411
 Today's high: $1,416
 
 Data: Coinalyze
+Information, not advice."
+"2026-12-17 11:35","VVV","playout","watchlist","no","26.287",,,,"⏱ 24 hours later: VVV $26.30, +4.0% since this update ($25.28).
+The move started at $23.94; the price is now above that.
+
 Information, not advice."
 "2026-12-17 14:53","ETH","update","channel","no","1461.7","1465.9","1489.6",,"📈 ETH up another 1.9% since the alert at 11:06 UTC, now $1,462
 (+3.6% since the move started at $1,411)
