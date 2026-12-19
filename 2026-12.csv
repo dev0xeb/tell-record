@@ -12482,7 +12482,7 @@ Today's low: $1,355
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-17 23:32","BTC","update","channel","yes","45001.5","45370","44620",,"📉 BTC -1.8% in 51 min, now $45,002
+"2026-12-17 23:32","BTC","update","channel","yes","45001.5","45370","44620","45681","📉 BTC -1.8% in 51 min, now $45,002
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $100.0M in 51 min
@@ -12495,7 +12495,7 @@ Today's low: $43,856
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-17 23:34","DOGE","extra","watchlist","no","0.045844","0.046363","0.045792",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-17 23:34","DOGE","extra","watchlist","no","0.045844","0.046363","0.045792","0.047859","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 DOGE -2.0% in 42 min, now $0.04584
 
@@ -12510,7 +12510,7 @@ Today's low: $0.04388
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-17 23:35","NEAR","extra","watchlist","no","2.2397","2.259","2.2519",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-17 23:35","NEAR","extra","watchlist","no","2.2397","2.259","2.2519","2.346","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 NEAR -2.9% in 43 min, now $2.240
 
@@ -12525,14 +12525,14 @@ Today's low: $2.237
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-17 23:35","ETH","followup","channel","no","1441.95","1451.9","1426.9",,"📉 ETH down another 1.7% since the alert at 23:02 UTC, now $1,442
+"2026-12-17 23:35","ETH","followup","channel","no","1441.95","1451.9","1426.9","1517.2","📉 ETH down another 1.7% since the alert at 23:02 UTC, now $1,442
 (-3.3% since the move started at $1,492)
 
 - Sellers outpaced buyers on Hyperliquid by $19.9M since 23:02 UTC
 - Open positions on Hyperliquid down 0.7% since 23:02 UTC (positions closing)
 
 Information, not advice."
-"2026-12-17 23:35","SOL","update","watchlist","no","56.152","56.561","55.545",,"📉 SOL -2.3% in 38 min, now $56.15
+"2026-12-17 23:35","SOL","update","watchlist","no","56.152","56.561","55.545","57.784","📉 SOL -2.3% in 38 min, now $56.15
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $2.6M in 38 min
@@ -12545,7 +12545,7 @@ Today's low: $54.00
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-17 23:39","ZEC","update","watchlist","no","652.635","660.76","646.79",,"📉 ZEC -3.4% in 59 min, now $652.64
+"2026-12-17 23:39","ZEC","update","watchlist","no","652.635","660.76","646.79","677.21","📉 ZEC -3.4% in 59 min, now $652.64
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $6.2M in 59 min
@@ -12559,7 +12559,7 @@ Today's low: $644.91
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-17 23:40","ENA","extra","watchlist","no","0.115895","0.1177","0.11724",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-17 23:40","ENA","extra","watchlist","no","0.115895","0.1177","0.11724","0.11995","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 ENA -3.0% in 59 min, now $0.1159
 
@@ -12574,11 +12574,32 @@ Today's low: $0.1016
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-18 00:12","BTC","followup","channel","no","45318.5","45175","44743",,"↩️ BTC has given back 61% of its drop ($45,833 → $44,528), now $45,319
+"2026-12-18 00:12","BTC","followup","channel","no","45318.5","45175","44743","45848","↩️ BTC has given back 61% of its drop ($45,833 → $44,528), now $45,319
 
 LEVELS
 Move started: $45,833
 Lowest in the move: $44,528
+
+Information, not advice."
+"2026-12-18 00:15","ZEC","followup","watchlist","no","666.685","658.49","647.27","675.72","↩️ ZEC has given back 63% of its drop ($675.27 → $652.21), now $666.69
+
+LEVELS
+Move started: $675.27
+Lowest in the move: $652.21
+
+Information, not advice."
+"2026-12-18 00:16","DOGE","followup","watchlist","no","0.046247","0.046349","0.045868","0.048033","↩️ DOGE has given back 62% of its drop ($0.04680 → $0.04537), now $0.04625
+
+LEVELS
+Move started: $0.04680
+Lowest in the move: $0.04537
+
+Information, not advice."
+"2026-12-18 00:16","SOL","followup","watchlist","no","56.8025","56.37","55.651","58.051","↩️ SOL has given back 61% of its drop ($57.47 → $55.75), now $56.80
+
+LEVELS
+Move started: $57.47
+Lowest in the move: $55.75
 
 Information, not advice."
 "2026-12-18 14:44","BTC","update","channel","yes","44872.5","44885","45826",,"📈 BTC +2.3% in 54 min, now $44,873
