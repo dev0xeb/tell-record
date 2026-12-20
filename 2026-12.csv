@@ -12983,7 +12983,7 @@ Today's low: $0.1200
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-19 17:26","ETH","update","channel","yes","1534.7","1538.7","1558",,"📉 ETH -2.0% in 22 min, now $1,535
+"2026-12-19 17:26","ETH","update","channel","yes","1534.7","1538.7","1558","1545","📉 ETH -2.0% in 22 min, now $1,535
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $14.8M in 22 min
@@ -12997,7 +12997,7 @@ Today's low: $1,514
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-19 17:28","INIT","update","watchlist","no","0.263495","0.28151","0.24555",,"📉 INIT -27.2% in 47 min, now $0.2635
+"2026-12-19 17:28","INIT","update","watchlist","no","0.263495","0.28151","0.24555","0.32793","📉 INIT -27.2% in 47 min, now $0.2635
 
 WHAT'S HAPPENING
 - Price fell below today's low ($0.2677)
@@ -13026,14 +13026,14 @@ Today's high: $47,067
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-20 14:00","BTC","followup","channel","no","46793.5","46151",,,"↩️ BTC has given back 60% of its rise ($46,404 → $47,390), now $46,794
+"2026-12-20 14:00","BTC","followup","channel","no","46793.5","46151","46703",,"↩️ BTC has given back 60% of its rise ($46,404 → $47,390), now $46,794
 
 LEVELS
 Move started: $46,404
 Highest in the move: $47,390
 
 Information, not advice."
-"2026-12-20 14:00","ETH","update","channel","yes","1522.4","1524",,,"📉 ETH -3.7% in 51 min, now $1,522
+"2026-12-20 14:00","ETH","update","channel","yes","1522.4","1524","1547.5",,"📉 ETH -3.7% in 51 min, now $1,522
 
 WHAT'S HAPPENING
 - Price fell below today's low ($1,535)
@@ -13047,7 +13047,7 @@ Today's low: $1,535
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-20 14:10","BTC","update","channel","yes","46486.5","46203",,,"📉 BTC -1.8% in 35 min, now $46,487
+"2026-12-20 14:10","BTC","update","channel","yes","46486.5","46203","46735",,"📉 BTC -1.8% in 35 min, now $46,487
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $60.8M in 35 min
@@ -13060,4 +13060,11 @@ Move started: $47,350
 Today's low: $46,150
 
 Data: Coinalyze
+Information, not advice."
+"2026-12-20 17:00","BTC","followup","channel","no","46799.5","46703",,,"↩️ BTC has given back 60% of its drop ($47,350 → $45,967), now $46,800
+
+LEVELS
+Move started: $47,350
+Lowest in the move: $45,967
+
 Information, not advice."
