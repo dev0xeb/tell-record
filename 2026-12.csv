@@ -12997,7 +12997,21 @@ Today's low: $1,514
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-20 13:10","BTC","update","channel","yes","47389.5","46502",,,"📈 BTC +2.1% in 56 min, now $47,390
+"2026-12-19 17:28","INIT","update","watchlist","no","0.263495","0.28151","0.24555",,"📉 INIT -27.2% in 47 min, now $0.2635
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.2677)
+- Sellers outpaced buyers on Hyperliquid by $135.7K in 47 min
+- Open positions down 1.6% on Hyperliquid during the move, down 12.2% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.3621
+Today's low: $0.2677
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-20 13:10","BTC","update","channel","yes","47389.5","46502","46787",,"📈 BTC +2.1% in 56 min, now $47,390
 
 WHAT'S HAPPENING
 - Price broke above today's high ($47,067)
