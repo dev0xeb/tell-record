@@ -13179,7 +13179,7 @@ Information, not advice."
 (longs pay shorts; the highest rate in 30 days)
 
 Information, not advice."
-"2026-12-20 13:10","BTC","update","channel","yes","47389.5","46502","46787",,"📈 BTC +2.1% in 56 min, now $47,390
+"2026-12-20 13:10","BTC","update","channel","yes","47389.5","46502","46787","45100","📈 BTC +2.1% in 56 min, now $47,390
 
 WHAT'S HAPPENING
 - Price broke above today's high ($47,067)
@@ -13191,6 +13191,21 @@ Price rose while open positions fell (positions closing). Buyers outpaced seller
 LEVELS
 Move started: $46,404
 Today's high: $47,067
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-20 13:26","SOL","update","watchlist","no","61.383","60.518","60.155",,"📈 SOL +2.5% in 31 min, now $61.38
+
+WHAT'S HAPPENING
+- Price broke above today's high ($60.30)
+- Buyers outpaced sellers on Hyperliquid by $3.6M in 31 min
+- Open positions down 0.5% on Hyperliquid during the move, up 0.2% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $1.5M of SOL shorts were liquidated in the last 31 min (Bybit $1.2M, OKX $378K)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $59.91
+Today's high: $60.30
 
 Data: Coinalyze
 Information, not advice."
@@ -13236,7 +13251,7 @@ Move started: $47,350
 Lowest in the move: $45,967
 
 Information, not advice."
-"2026-12-21 08:59","ETH","update","channel","yes","1490.65","1495.6",,,"📉 ETH -2.2% in 60 min, now $1,491
+"2026-12-21 08:59","ETH","update","channel","yes","1490.65","1495.6","1488.3",,"📉 ETH -2.2% in 60 min, now $1,491
 
 WHAT'S HAPPENING
 - Price fell below today's low ($1,493)
