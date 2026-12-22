@@ -13565,7 +13565,7 @@ Information, not advice."
 The move started at $32.49; the price is now below that.
 
 Information, not advice."
-"2026-12-21 18:26","INIT","update","watchlist","no","0.19993","0.22364","0.17057",,"📈 INIT +17.6% in 48 min, now $0.1999
+"2026-12-21 18:26","INIT","update","watchlist","no","0.19993","0.22364","0.17057","0.1631","📈 INIT +17.6% in 48 min, now $0.1999
 
 WHAT'S HAPPENING
 - Open positions up 3.4% on Hyperliquid during the move, down 0.0% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
@@ -13576,6 +13576,13 @@ Move started: $0.1699
 Today's high: $0.3449
 
 Data: Coinalyze
+Information, not advice."
+"2026-12-21 18:51","INIT","followup","watchlist","no","0.226275","0.22468","0.18284","0.15083","📈 INIT up another 13.2% since the alert at 18:26 UTC, now $0.2263
+(+33.1% since the move started at $0.1699)
+
+- Buyers outpaced sellers on Hyperliquid by $106.2K since 18:26 UTC
+- Open positions on Hyperliquid down 5.4% since 18:26 UTC (positions closing)
+
 Information, not advice."
 "2026-12-22 03:12","ETH","update","channel","yes","1512.95","1504.7","1450",,"📈 ETH +1.9% in 57 min, now $1,513
 
