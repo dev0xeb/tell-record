@@ -13584,7 +13584,7 @@ Information, not advice."
 - Open positions on Hyperliquid down 5.4% since 18:26 UTC (positions closing)
 
 Information, not advice."
-"2026-12-21 21:11","ONDO","extra","watchlist","no","0.155015","0.15513","0.15336",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-21 21:11","ONDO","extra","watchlist","no","0.155015","0.15513","0.15336","0.15611","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 ONDO -2.7% in 57 min, now $0.1550
 
@@ -13598,6 +13598,13 @@ Move started: $0.1594
 Today's low: $0.1515
 
 Data: Coinalyze
+Information, not advice."
+"2026-12-21 22:10","INIT","followup","watchlist","no","0.177145","0.18583","0.20248","0.18555","📉 INIT down another 13.3% since the alert at 21:56 UTC, now $0.1771
+(-28.9% since the move started at $0.2492)
+
+- Sellers outpaced buyers on Hyperliquid by $28.1K since 21:56 UTC
+- Open positions on Hyperliquid down 2.1% since 21:56 UTC (positions closing)
+
 Information, not advice."
 "2026-12-22 03:12","ETH","update","channel","yes","1512.95","1504.7","1450",,"📈 ETH +1.9% in 57 min, now $1,513
 
@@ -13661,7 +13668,7 @@ Move started: $45,749
 Lowest in the move: $44,623
 
 Information, not advice."
-"2026-12-22 20:32","BTC","update","channel","yes","46405.5",,,,"📈 BTC +2.5% in 48 min, now $46,406
+"2026-12-22 20:32","BTC","update","channel","yes","46405.5","47924",,,"📈 BTC +2.5% in 48 min, now $46,406
 
 WHAT'S HAPPENING
 - Price broke above today's high ($45,915)
@@ -13675,4 +13682,25 @@ Move started: $45,273
 Today's high: $45,915
 
 Data: Coinalyze
+Information, not advice."
+"2026-12-22 20:46","ETH","update","channel","yes","1514","1542.8",,,"📈 ETH +2.5% in 55 min, now $1,514
+
+WHAT'S HAPPENING
+- Price broke above today's high ($1,514)
+- Buyers outpaced sellers on Hyperliquid by $17.6M in 55 min
+- About $3.5M of ETH shorts were liquidated in the last 55 min (Bybit $2.2M, OKX $1.3M)
+Price rose; open positions barely changed. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $1,477
+Today's high: $1,514
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-22 21:05","BTC","followup","channel","no","47265.5","48332",,,"📈 BTC up another 1.9% since the alert at 20:32 UTC, now $47,266
+(+4.4% since the move started at $45,273)
+
+- Buyers outpaced sellers on Hyperliquid by $36.8M since 20:32 UTC
+- Open positions on Hyperliquid up 2.0% since 20:32 UTC (new positions opening)
+
 Information, not advice."
