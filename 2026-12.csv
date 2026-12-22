@@ -13502,7 +13502,7 @@ Information, not advice."
 The move started at $1,581; the price is now below that.
 
 Information, not advice."
-"2026-12-22 03:12","ETH","update","channel","yes","1512.95","1504.7",,,"📈 ETH +1.9% in 57 min, now $1,513
+"2026-12-22 03:12","ETH","update","channel","yes","1512.95","1504.7","1450",,"📈 ETH +1.9% in 57 min, now $1,513
 
 WHAT'S HAPPENING
 - Price broke above today's high ($1,491)
@@ -13524,7 +13524,7 @@ Move started: $1,485
 Highest in the move: $1,514
 
 Information, not advice."
-"2026-12-22 05:23","ETH","update","channel","yes","1477.15","1465.9",,,"📉 ETH -1.8% in 59 min, now $1,477
+"2026-12-22 05:23","ETH","update","channel","yes","1477.15","1464.6",,,"📉 ETH -1.8% in 59 min, now $1,477
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $22.5M in 59 min
@@ -13538,7 +13538,7 @@ Today's low: $1,477
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-22 05:31","BTC","update","channel","yes","44870.5",,,,"📉 BTC -1.9% in 58 min, now $44,871
+"2026-12-22 05:31","BTC","update","channel","yes","44870.5","44856",,,"📉 BTC -1.9% in 58 min, now $44,871
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $119.9M in 58 min
@@ -13550,4 +13550,10 @@ Move started: $45,749
 Today's low: $44,789
 
 Data: Coinalyze
+Information, not advice."
+"2026-12-22 06:41","ETH","followup","channel","no","1450.25",,,,"📉 ETH down another 1.8% since the alert at 05:23 UTC, now $1,450
+(-3.6% since the move started at $1,505)
+
+- Sellers outpaced buyers on Hyperliquid by $23.5M since 05:23 UTC
+
 Information, not advice."
