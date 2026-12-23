@@ -13697,7 +13697,7 @@ Move started: $0.1572
 Lowest in the move: $0.1496
 
 Information, not advice."
-"2026-12-22 02:42","ONDO","extra","watchlist","no","0.15694","0.15343","0.14997",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-22 02:42","ONDO","extra","watchlist","no","0.15694","0.15343","0.14997","0.15181","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📈 ONDO +4.0% in 48 min, now $0.1569
 
@@ -13712,7 +13712,7 @@ Today's high: $0.1573
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-22 02:43","ONDO","update","watchlist","no","0.15723","0.1539","0.14998",,"📈 ONDO +4.2% in 49 min, now $0.1572
+"2026-12-22 02:43","ONDO","update","watchlist","no","0.15723","0.1539","0.14998","0.15175","📈 ONDO +4.2% in 49 min, now $0.1572
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $290.4K in 49 min
@@ -13769,8 +13769,57 @@ Today's high: $0.2130
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-22 03:28","INIT","update","watchlist","no","0.21843","0.18506","0.16514",,"📈 INIT up another 16.5% since the alert at 23:03 UTC, now $0.2184
+"2026-12-22 03:28","INIT","update","watchlist","no","0.21843","0.18506","0.16514","0.18702","📈 INIT up another 16.5% since the alert at 23:03 UTC, now $0.2184
 (+32.1% since the move started at $0.1653)
+
+Information, not advice."
+"2026-12-22 03:46","ONDO","extra","watchlist","no","0.15239","0.15554","0.15222",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 ONDO -2.8% in 43 min, now $0.1524
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $226.1K in 43 min
+- Open positions down 1.4% on Hyperliquid during the move, down 0.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.1568
+Today's low: $0.1402
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-22 03:51","ONDO","followup","watchlist","no","0.150395","0.15507","0.15125",,"↩️ ONDO is back below where the move started ($0.1509), now $0.1504
+
+LEVELS
+Move started: $0.1509
+Highest in the move: $0.1572
+
+Information, not advice."
+"2026-12-22 04:04","INIT","followup","watchlist","no","0.188015","0.14509","0.17061","0.17618","↩️ INIT has given back 60% of its rise ($0.1653 → $0.2221), now $0.1880
+
+LEVELS
+Move started: $0.1653
+Highest in the move: $0.2221
+
+Information, not advice."
+"2026-12-22 04:08","INIT","update","watchlist","no","0.180915","0.14664","0.16377","0.17618","📉 INIT -19.2% in 59 min, now $0.1809
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.1873)
+- Open positions down 13.0% on Hyperliquid during the move, down 0.7% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Buying vs selling isn't clear (Tell missed part of the move).
+
+LEVELS
+Move started: $0.2238
+Today's low: $0.1873
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-22 04:22","ZEC","followup","watchlist","no","616.04","608.44","599.11","723.4","↩️ ZEC has given back 61% of its rise ($606.42 → $631.21), now $616.04
+
+LEVELS
+Move started: $606.42
+Highest in the move: $631.21
 
 Information, not advice."
 "2026-12-22 04:34","ETH","followup","channel","no","1496.45","1470.3","1461.7",,"↩️ ETH has given back 61% of its rise ($1,485 → $1,514), now $1,496
