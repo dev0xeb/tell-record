@@ -13773,7 +13773,7 @@ Information, not advice."
 (+32.1% since the move started at $0.1653)
 
 Information, not advice."
-"2026-12-22 03:46","ONDO","extra","watchlist","no","0.15239","0.15554","0.15222",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-22 03:46","ONDO","extra","watchlist","no","0.15239","0.15554","0.15222","0.15295","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 ONDO -2.8% in 43 min, now $0.1524
 
@@ -13788,7 +13788,7 @@ Today's low: $0.1402
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-22 03:51","ONDO","followup","watchlist","no","0.150395","0.15507","0.15125",,"↩️ ONDO is back below where the move started ($0.1509), now $0.1504
+"2026-12-22 03:51","ONDO","followup","watchlist","no","0.150395","0.15507","0.15125","0.15406","↩️ ONDO is back below where the move started ($0.1509), now $0.1504
 
 LEVELS
 Move started: $0.1509
@@ -13815,21 +13815,42 @@ Today's low: $0.1873
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-22 04:22","ZEC","followup","watchlist","no","616.04","608.44","599.11","723.4","↩️ ZEC has given back 61% of its rise ($606.42 → $631.21), now $616.04
+"2026-12-22 04:22","ZEC","followup","watchlist","no","616.04","608.44","599.11","726.24","↩️ ZEC has given back 61% of its rise ($606.42 → $631.21), now $616.04
 
 LEVELS
 Move started: $606.42
 Highest in the move: $631.21
 
 Information, not advice."
-"2026-12-22 04:34","ETH","followup","channel","no","1496.45","1470.3","1461.7",,"↩️ ETH has given back 61% of its rise ($1,485 → $1,514), now $1,496
+"2026-12-22 04:34","ETH","followup","channel","no","1496.45","1470.3","1461.7","1527","↩️ ETH has given back 61% of its rise ($1,485 → $1,514), now $1,496
 
 LEVELS
 Move started: $1,485
 Highest in the move: $1,514
 
 Information, not advice."
-"2026-12-22 05:23","ETH","update","channel","yes","1477.15","1464.6","1476.3",,"📉 ETH -1.8% in 59 min, now $1,477
+"2026-12-22 04:54","INIT","followup","watchlist","no","0.15536","0.12008","0.18701","0.16188","📉 INIT down another 14.1% since the alert at 04:08 UTC, now $0.1554
+(-30.6% since the move started at $0.2238)
+
+- Open positions on Hyperliquid up 0.6% since 04:08 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-22 05:06","ONDO","extra","watchlist","no","0.152405","0.14833","0.15373",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+
+📉 ONDO -2.8% in 23 min, now $0.1524
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $304.4K in 23 min
+- Open positions down 3.7% on Hyperliquid during the move, down 1.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.1569
+Today's low: $0.1402
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-22 05:23","ETH","update","channel","yes","1477.15","1464.6","1476.3","1517.9","📉 ETH -1.8% in 59 min, now $1,477
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $22.5M in 59 min
@@ -13843,6 +13864,13 @@ Today's low: $1,477
 
 Data: Coinalyze
 Information, not advice."
+"2026-12-22 05:26","INIT","followup","watchlist","no","0.133385","0.10857","0.17493",,"📉 INIT down another 14.1% since the follow-up at 04:54 UTC, now $0.1334
+(-40.4% since the move started at $0.2238)
+
+- Sellers outpaced buyers on Hyperliquid by $67.9K since 04:54 UTC
+- Open positions on Hyperliquid down 2.9% since 04:54 UTC (positions closing)
+
+Information, not advice."
 "2026-12-22 05:31","BTC","update","channel","yes","44870.5","44856","45638",,"📉 BTC -1.9% in 58 min, now $44,871
 
 WHAT'S HAPPENING
@@ -13853,6 +13881,19 @@ Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
 LEVELS
 Move started: $45,749
 Today's low: $44,789
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-22 05:35","ONDO","update","watchlist","no","0.150025","0.14908","0.15539",,"📉 ONDO -4.4% in 52 min, now $0.1500
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $392.8K in 52 min
+- Open positions down 4.4% on Hyperliquid during the move, down 0.9% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.1569
+Today's low: $0.1402
 
 Data: Coinalyze
 Information, not advice."
