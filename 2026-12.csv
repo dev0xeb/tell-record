@@ -13957,7 +13957,7 @@ Information, not advice."
 - Open positions on Hyperliquid down 2.3% since 07:20 UTC (positions closing)
 
 Information, not advice."
-"2026-12-22 08:26","INIT","update","watchlist","no","0.148035","0.17493","0.17987",,"📉 INIT -19.8% in 41 min, now $0.1480
+"2026-12-22 08:26","INIT","update","watchlist","no","0.148035","0.17493","0.17987","0.20298","📉 INIT -19.8% in 41 min, now $0.1480
 
 WHAT'S HAPPENING
 - Open positions up 9.0% on Hyperliquid during the move, up 0.6% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
@@ -13969,12 +13969,45 @@ Today's low: $0.1045
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-22 08:30","BTC","followup","channel","no","45298.5","45600","45463",,"↩️ BTC has given back 60% of its drop ($45,749 → $44,623), now $45,299
+"2026-12-22 08:30","BTC","followup","channel","no","45298.5","45600","45463","47280","↩️ BTC has given back 60% of its drop ($45,749 → $44,623), now $45,299
 
 LEVELS
 Move started: $45,749
 Lowest in the move: $44,623
 
+Information, not advice."
+"2026-12-22 08:54","INIT","followup","watchlist","no","0.18983","0.18895","0.17378","0.19","📈 INIT up another 14.9% since the alert at 08:43 UTC, now $0.1898
+(+38.7% since the move started at $0.1369)
+
+- Buyers outpaced sellers on Hyperliquid by $40.0K since 08:43 UTC
+- Open positions on Hyperliquid down 2.8% since 08:43 UTC (positions closing)
+
+Information, not advice."
+"2026-12-22 09:26","INIT","update","watchlist","no","0.172415","0.15168","0.1756",,"📉 INIT -19.7% in 25 min, now $0.1724
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $74.2K in 25 min
+- Open positions down 10.8% on Hyperliquid during the move, down 8.5% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.2148
+Today's low: $0.1045
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-22 09:42","INIT","update","watchlist","no","0.19387","0.13447","0.19178",,"📈 INIT +19.9% in 60 min, now $0.1939
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $65.1K in 60 min
+- Open positions down 19.5% on Hyperliquid during the move, down 10.6% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buying and selling on Hyperliquid were about even.
+
+LEVELS
+Move started: $0.1617
+Today's high: $0.2239
+
+Data: Coinalyze
 Information, not advice."
 "2026-12-22 20:32","BTC","update","channel","yes","46405.5","47924","47530",,"📈 BTC +2.5% in 48 min, now $46,406
 
