@@ -13884,7 +13884,7 @@ Today's low: $44,789
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-22 05:35","ONDO","update","watchlist","no","0.150025","0.14908","0.15539",,"📉 ONDO -4.4% in 52 min, now $0.1500
+"2026-12-22 05:35","ONDO","update","watchlist","no","0.150025","0.14908","0.15539","0.15388","📉 ONDO -4.4% in 52 min, now $0.1500
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $392.8K in 52 min
@@ -13904,7 +13904,7 @@ Information, not advice."
 - Open positions on Hyperliquid up 9.8% since 05:26 UTC (new positions opening)
 
 Information, not advice."
-"2026-12-22 06:37","STRK","extra","watchlist","no","0.04689","0.04893","0.04665",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-22 06:37","STRK","extra","watchlist","no","0.04689","0.04893","0.04665","0.05398","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 STRK -5.8% in 37 min, now $0.04689
 
@@ -13920,10 +13920,41 @@ Today's low: $0.04796
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-22 06:41","ETH","followup","channel","no","1450.25","1453.8","1480.4",,"📉 ETH down another 1.8% since the alert at 05:23 UTC, now $1,450
+"2026-12-22 06:41","ETH","followup","channel","no","1450.25","1453.8","1480.4","1520.2","📉 ETH down another 1.8% since the alert at 05:23 UTC, now $1,450
 (-3.6% since the move started at $1,505)
 
 - Sellers outpaced buyers on Hyperliquid by $23.5M since 05:23 UTC
+
+Information, not advice."
+"2026-12-22 07:11","INIT","update","watchlist","no","0.12644","0.15668","0.13708","0.16747","📈 INIT +21.0% in 29 min, now $0.1264
+
+WHAT'S HAPPENING
+Price rose; open positions barely changed. Buying vs selling isn't clear (Tell missed part of the move).
+
+LEVELS
+Move started: $0.1045
+Today's high: $0.2239
+
+Information, not advice."
+"2026-12-22 07:14","ONDO","followup","watchlist","no","0.154175","0.1537","0.15641",,"↩️ ONDO has given back 71% of its drop ($0.1569 → $0.1477), now $0.1542
+
+LEVELS
+Move started: $0.1569
+Lowest in the move: $0.1477
+
+Information, not advice."
+"2026-12-22 07:20","INIT","followup","watchlist","no","0.14579","0.16887","0.1502","0.16992","📈 INIT up another 15.3% since the alert at 07:11 UTC, now $0.1458
+(+39.5% since the move started at $0.1045)
+
+- Buyers outpaced sellers on Hyperliquid by $18.7K since 07:11 UTC
+- Open positions on Hyperliquid down 2.0% since 07:11 UTC (positions closing)
+
+Information, not advice."
+"2026-12-22 07:28","INIT","followup","watchlist","no","0.167925","0.14907","0.16107",,"📈 INIT up another 15.2% since the follow-up at 07:20 UTC, now $0.1679
+(+60.7% since the move started at $0.1045)
+
+- Buyers outpaced sellers on Hyperliquid by $17.0K since 07:20 UTC
+- Open positions on Hyperliquid down 2.3% since 07:20 UTC (positions closing)
 
 Information, not advice."
 "2026-12-22 08:30","BTC","followup","channel","no","45298.5","45600","45463",,"↩️ BTC has given back 60% of its drop ($45,749 → $44,623), now $45,299
