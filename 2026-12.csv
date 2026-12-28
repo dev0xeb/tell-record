@@ -15764,7 +15764,7 @@ Information, not advice."
 The move started at $2.706; the price is now below that.
 
 Information, not advice."
-"2026-12-27 15:28","PUMP","update","watchlist","no","0.003235","0.003292","0.00341",,"📈 PUMP +2.8% in 59 min, now $0.003235
+"2026-12-27 15:28","PUMP","update","watchlist","no","0.003235","0.003292","0.00341","0.003166","📈 PUMP +2.8% in 59 min, now $0.003235
 
 WHAT'S HAPPENING
 - Price broke above today's high ($0.003174)
@@ -15775,6 +15775,29 @@ Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
 LEVELS
 Move started: $0.003148
 Today's high: $0.003174
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-27 16:04","PUMP","followup","watchlist","no","0.003342","0.003294","0.003363","0.003163","📈 PUMP up another 3.3% since the alert at 15:28 UTC, now $0.003342
+(+6.2% since the move started at $0.003148)
+
+- Open positions on Hyperliquid up 4.4% since 15:28 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-27 16:14","PUMP","funding","watchlist","no","0.003317","0.003355","0.003346","0.003161","💸 PUMP funding on Hyperliquid at its highest in 30 days (+0.0077% per hour)
+(longs pay shorts; the highest rate in 30 days)
+
+Information, not advice."
+"2026-12-27 16:41","PUMP","update","watchlist","no","0.003266","0.003427","0.003426",,"📉 PUMP -2.9% in 30 min, now $0.003266
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $371.4K in 30 min
+- Open positions down 0.6% on Hyperliquid during the move, up 2.7% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.003362
+Today's low: $0.003090
 
 Data: Coinalyze
 Information, not advice."
