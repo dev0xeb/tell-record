@@ -15926,7 +15926,35 @@ Move started: $49,639
 Lowest in the move: $48,908
 
 Information, not advice."
-"2026-12-28 07:17","ETH","update","channel","yes","1530.15","1529","1538.5",,"📉 ETH -1.7% in 52 min, now $1,530
+"2026-12-28 06:53","PUMP","update","watchlist","no","0.003077","0.003044","0.00307","0.003482","📉 PUMP -3.8% in 58 min, now $0.003077
+
+WHAT'S HAPPENING
+- Price fell below today's low ($0.003188)
+- Sellers outpaced buyers on Hyperliquid by $2.6M in 58 min
+- Open positions down 4.7% on Hyperliquid during the move, down 3.4% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.003197
+Today's low: $0.003188
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-28 07:13","NEAR","update","watchlist","no","2.07805","2.0889","2.1101","2.2252","📉 NEAR -2.4% in 23 min, now $2.078
+
+WHAT'S HAPPENING
+- Price fell below today's low ($2.111)
+- Sellers outpaced buyers on Hyperliquid by $1.2M in 23 min
+- Open positions down 0.7% on Hyperliquid during the move, down 0.7% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $2.129
+Today's low: $2.111
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-28 07:17","ETH","update","channel","yes","1530.15","1529","1538.5","1569.1","📉 ETH -1.7% in 52 min, now $1,530
 
 WHAT'S HAPPENING
 - Price fell below today's low ($1,551)
@@ -15941,7 +15969,7 @@ Today's low: $1,551
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-28 07:18","BTC","update","channel","yes","47752.5","47977","48331",,"📉 BTC -1.5% in 14 min, now $47,753
+"2026-12-28 07:18","BTC","update","channel","yes","47752.5","47977","48331","48869","📉 BTC -1.5% in 14 min, now $47,753
 
 WHAT'S HAPPENING
 - Price fell below today's low ($48,137)
