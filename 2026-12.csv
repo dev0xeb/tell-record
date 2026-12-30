@@ -16143,7 +16143,7 @@ Move started: $1,573
 Lowest in the move: $1,545
 
 Information, not advice."
-"2026-12-29 15:22","BTC","update","channel","yes","47911.5","48092","47795",,"📉 BTC -1.4% in 49 min, now $47,912
+"2026-12-29 15:22","BTC","update","channel","yes","47911.5","48092","47795","48987","📉 BTC -1.4% in 49 min, now $47,912
 
 WHAT'S HAPPENING
 - Price fell below today's low ($48,100)
@@ -16155,6 +16155,19 @@ Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
 LEVELS
 Move started: $48,612
 Today's low: $48,100
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-29 15:27","VVV","update","watchlist","no","37.0615","36.483","36.109",,"📉 VVV -3.3% in 57 min, now $37.06
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $582.1K in 57 min
+- Open positions down 1.1% on Hyperliquid during the move, down 1.1% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $38.33
+Today's low: $36.50
 
 Data: Coinalyze
 Information, not advice."
@@ -16210,5 +16223,26 @@ Price rose while open positions fell (positions closing). Buyers outpaced seller
 LEVELS
 Move started: $47,998
 Today's high: $48,432
+
+Information, not advice."
+"2026-12-30 14:16","ETH","update","channel","yes","1594.25","1581.8",,,"📈 ETH +1.4% in 55 min, now $1,594
+
+WHAT'S HAPPENING
+- Price broke above today's high ($1,589)
+- Buyers outpaced sellers on Hyperliquid by $26.4M in 55 min
+- Open positions down 1.0% on Hyperliquid during the move, up 0.8% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price rose while open positions fell (positions closing). Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $1,572
+Today's high: $1,589
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-30 14:36","ETH","followup","channel","no","1582.05",,,,"↩️ ETH has given back 61% of its rise ($1,572 → $1,598), now $1,582
+
+LEVELS
+Move started: $1,572
+Highest in the move: $1,598
 
 Information, not advice."
