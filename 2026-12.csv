@@ -16416,7 +16416,7 @@ Move started: $2.307
 Lowest in the move: $2.219
 
 Information, not advice."
-"2026-12-30 05:47","PUMP","extra","watchlist","no","0.003526","0.003396","0.003463",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-30 05:47","PUMP","extra","watchlist","no","0.003526","0.003396","0.003463","0.003675","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📈 PUMP +4.0% in 41 min, now $0.003526
 
@@ -16488,7 +16488,7 @@ Today's high: $2.369
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-30 06:47","PUMP","extra","watchlist","no","0.003396","0.003455","0.003493",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-30 06:47","PUMP","extra","watchlist","no","0.003396","0.003455","0.003493","0.003597","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 PUMP -3.8% in 59 min, now $0.003396
 
@@ -16518,10 +16518,16 @@ Today's low: $2.219
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-30 07:36","ZEC","followup","watchlist","no","955.31","951.57","951.6",,"📈 ZEC up another 3.3% since the alert at 05:15 UTC, now $955.31
+"2026-12-30 07:36","ZEC","followup","watchlist","no","955.31","951.57","951.6","1042.1","📈 ZEC up another 3.3% since the alert at 05:15 UTC, now $955.31
 (+10.0% since the move started at $868.61)
 
 - Open positions on Hyperliquid up 5.0% since 05:15 UTC (new positions opening)
+
+Information, not advice."
+"2026-12-30 08:23","NEAR","followup","watchlist","no","2.38965","2.4008","2.4395","2.6146","📈 NEAR up another 3.3% since the alert at 06:01 UTC, now $2.390
+(+6.7% since the move started at $2.241)
+
+- Open positions on Hyperliquid up 11.4% since 06:01 UTC (new positions opening)
 
 Information, not advice."
 "2026-12-30 14:16","ETH","update","channel","yes","1594.25","1581.8","1551.1",,"📈 ETH +1.4% in 55 min, now $1,594
