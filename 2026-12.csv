@@ -16346,7 +16346,7 @@ Information, not advice."
 - Open positions on Hyperliquid up 3.5% since 01:37 UTC (new positions opening)
 
 Information, not advice."
-"2026-12-30 03:33","NEAR","extra","watchlist","no","2.25205","2.2414","2.3176",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-30 03:33","NEAR","extra","watchlist","no","2.25205","2.2414","2.3176","2.674","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 NEAR -2.4% in 35 min, now $2.252
 
@@ -16362,7 +16362,21 @@ Today's low: $2.282
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-30 04:10","BTC","update","channel","yes","47684.5","48318","48578",,"📉 BTC -1.4% in 58 min, now $47,685
+"2026-12-30 03:50","NEAR","update","watchlist","no","2.23075","2.2425","2.3632","2.6779","📉 NEAR -3.3% in 52 min, now $2.231
+
+WHAT'S HAPPENING
+- Price fell below today's low ($2.282)
+- Sellers outpaced buyers on Hyperliquid by $1.1M in 52 min
+- Open positions down 1.8% on Hyperliquid during the move, down 0.8% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $2.307
+Today's low: $2.282
+
+Data: Coinalyze
+Information, not advice."
+"2026-12-30 04:10","BTC","update","channel","yes","47684.5","48318","48578","51239","📉 BTC -1.4% in 58 min, now $47,685
 
 WHAT'S HAPPENING
 - Price fell below today's low ($47,943)
@@ -16374,7 +16388,7 @@ Move started: $48,350
 Today's low: $47,943
 
 Information, not advice."
-"2026-12-30 04:23","BTC","followup","channel","no","48085.5","48726","48689",,"↩️ BTC has given back 60% of its drop ($48,350 → $47,685), now $48,086
+"2026-12-30 04:23","BTC","followup","channel","no","48085.5","48726","48689","51294","↩️ BTC has given back 60% of its drop ($48,350 → $47,685), now $48,086
 
 LEVELS
 Move started: $48,350
@@ -16468,7 +16482,7 @@ Information, not advice."
 (+3.4% since the move started at $48,210)
 
 Information, not advice."
-"2026-12-31 00:18","ETH","update","channel","yes","1603.25","1648.9",,,"📈 ETH +1.4% in 53 min, now $1,603
+"2026-12-31 00:18","ETH","update","channel","yes","1603.25","1648.9","1648.6",,"📈 ETH +1.4% in 53 min, now $1,603
 
 WHAT'S HAPPENING
 - Price broke above today's high ($1,599)
@@ -16482,7 +16496,7 @@ Today's high: $1,599
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-31 00:22","BTC","followup","channel","no","50499.5","51456",,,"📈 BTC up another 1.4% since the follow-up at 22:11 UTC, now $50,500
+"2026-12-31 00:22","BTC","followup","channel","no","50499.5","51456","51294",,"📈 BTC up another 1.4% since the follow-up at 22:11 UTC, now $50,500
 (+4.8% since the move started at $48,210)
 
 - Buyers outpaced sellers on Hyperliquid by $38.2M since 22:11 UTC
