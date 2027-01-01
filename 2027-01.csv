@@ -7,7 +7,7 @@ Information, not advice."
 (shorts pay longs; the lowest rate in 30 days)
 
 Information, not advice."
-"2027-01-01 14:34","ETH","update","channel","yes","1598.55",,,,"📉 ETH -1.6% in 48 min, now $1,599
+"2027-01-01 14:34","ETH","update","channel","yes","1598.55","1613.1",,,"📉 ETH -1.6% in 48 min, now $1,599
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $13.5M in 48 min
@@ -20,7 +20,7 @@ Today's low: $1,585
 
 Data: Coinalyze
 Information, not advice."
-"2027-01-01 14:34","BTC","update","channel","yes","48769.5",,,,"📉 BTC -1.6% in 48 min, now $48,770
+"2027-01-01 14:34","BTC","update","channel","yes","48769.5","48892",,,"📉 BTC -1.6% in 48 min, now $48,770
 
 WHAT'S HAPPENING
 - Price fell below today's low ($49,055)
@@ -34,4 +34,11 @@ Move started: $49,580
 Today's low: $49,055
 
 Data: Coinalyze
+Information, not advice."
+"2027-01-01 15:00","ETH","followup","channel","no","1615.45","1616.4",,,"↩️ ETH has given back 65% of its drop ($1,625 → $1,599), now $1,615
+
+LEVELS
+Move started: $1,625
+Lowest in the move: $1,599
+
 Information, not advice."
