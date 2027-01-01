@@ -16985,7 +16985,7 @@ Information, not advice."
 (+3.4% since the move started at $48,210)
 
 Information, not advice."
-"2026-12-30 22:42","BANANA","followup","watchlist","no","4.02485","3.9963","3.858",,"📉 BANANA down another 4.2% since the follow-up at 21:17 UTC, now $4.025
+"2026-12-30 22:42","BANANA","followup","watchlist","no","4.02485","3.9963","3.858","4.7058","📉 BANANA down another 4.2% since the follow-up at 21:17 UTC, now $4.025
 (-13.2% since the move started at $4.636)
 
 - Open positions on Hyperliquid down 1.6% since 21:17 UTC (positions closing)
@@ -17011,7 +17011,7 @@ Today's low: $2.119
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-30 23:15","BANANA","extra","watchlist","no","4.02345","4.0209","3.9039",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2026-12-30 23:15","BANANA","extra","watchlist","no","4.02345","4.0209","3.9039","4.5192","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📈 BANANA +2.8% in 5 min, now $4.023
 
@@ -17027,7 +17027,14 @@ Today's high: $7.352
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-31 00:18","ETH","update","channel","yes","1603.25","1648.9","1648.6",,"📈 ETH +1.4% in 53 min, now $1,603
+"2026-12-31 00:10","LIT","followup","watchlist","no","2.47185","2.533","2.5252","2.4172","↩️ LIT has given back 61% of its drop ($2.529 → $2.385), now $2.472
+
+LEVELS
+Move started: $2.529
+Lowest in the move: $2.385
+
+Information, not advice."
+"2026-12-31 00:18","ETH","update","channel","yes","1603.25","1648.9","1648.6","1602.5","📈 ETH +1.4% in 53 min, now $1,603
 
 WHAT'S HAPPENING
 - Price broke above today's high ($1,599)
@@ -17041,12 +17048,25 @@ Today's high: $1,599
 
 Data: Coinalyze
 Information, not advice."
-"2026-12-31 00:22","BTC","followup","channel","no","50499.5","51456","51338",,"📈 BTC up another 1.4% since the follow-up at 22:11 UTC, now $50,500
+"2026-12-31 00:22","BTC","followup","channel","no","50499.5","51456","51338","49470","📈 BTC up another 1.4% since the follow-up at 22:11 UTC, now $50,500
 (+4.8% since the move started at $48,210)
 
 - Buyers outpaced sellers on Hyperliquid by $38.2M since 22:11 UTC
 - Open positions on Hyperliquid down 0.9% since 22:11 UTC (positions closing)
 
+Information, not advice."
+"2026-12-31 00:35","PUMP","update","watchlist","no","0.003577","0.003641","0.003665",,"📈 PUMP +3.3% in 59 min, now $0.003577
+
+WHAT'S HAPPENING
+- Buyers outpaced sellers on Hyperliquid by $1.2M in 59 min
+- Open positions up 3.4% on Hyperliquid during the move, up 3.3% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $0.003464
+Today's high: $0.003600
+
+Data: Coinalyze
 Information, not advice."
 "2026-12-31 00:37","ETH","followup","channel","no","1629.45","1639.9","1644.6",,"📈 ETH up another 1.6% since the alert at 00:18 UTC, now $1,629
 (+3.0% since the move started at $1,581)
@@ -17054,6 +17074,20 @@ Information, not advice."
 - Buyers outpaced sellers on Hyperliquid by $29.8M since 00:18 UTC
 - Open positions on Hyperliquid up 1.0% since 00:18 UTC (new positions opening)
 
+Information, not advice."
+"2026-12-31 00:37","SOL","update","watchlist","no","61.3575","61.326","61.195",,"📈 SOL +2.2% in 54 min, now $61.36
+
+WHAT'S HAPPENING
+- Price broke above today's high ($60.94)
+- Buyers outpaced sellers on Hyperliquid by $3.6M in 54 min
+- Open positions up 0.7% on Hyperliquid during the move, up 0.6% in 1 hour across Bybit, OKX and Hyperliquid (new positions opening; can't tell if mostly longs or shorts)
+Price and open positions both rose. Buyers outpaced sellers on Hyperliquid.
+
+LEVELS
+Move started: $60.05
+Today's high: $60.94
+
+Data: Coinalyze
 Information, not advice."
 "2026-12-31 01:00","BTC","update","channel","no","51200.5","50857","51345",,"📈 BTC up another 1.4% since the follow-up at 00:22 UTC, now $51,201
 (+6.2% since the move started at $48,210)
