@@ -11,6 +11,10 @@ Information, not advice."
 (shorts pay longs; the lowest rate in 30 days)
 
 Information, not advice."
+"2027-01-01 03:00","STRK","playout","watchlist","no","0.07827",,,,"⏱ 24 hours later: STRK $0.07817, −5.5% since this update ($0.08268).
+The move started at $0.07561; the price is now above that.
+
+Information, not advice."
 "2027-01-01 14:34","ETH","update","channel","yes","1598.55","1613.1","1614.9",,"📉 ETH -1.6% in 48 min, now $1,599
 
 WHAT'S HAPPENING
@@ -82,14 +86,14 @@ Today's low: $48,616
 
 Data: Coinalyze
 Information, not advice."
-"2027-01-01 23:16","ETH","followup","channel","no","1548.15","1535.5",,,"📉 ETH down another 1.5% since the alert at 21:21 UTC, now $1,548
+"2027-01-01 23:16","ETH","followup","channel","no","1548.15","1535.5","1544.4",,"📉 ETH down another 1.5% since the alert at 21:21 UTC, now $1,548
 (-3.7% since the move started at $1,608)
 
 - Sellers outpaced buyers on Hyperliquid by $21.2M since 21:21 UTC
 - Open positions on Hyperliquid up 0.9% since 21:21 UTC (new positions opening)
 
 Information, not advice."
-"2027-01-01 23:17","BTC","followup","channel","no","47113.5","46893",,,"📉 BTC down another 1.2% since the alert at 21:25 UTC, now $47,114
+"2027-01-01 23:17","BTC","followup","channel","no","47113.5","46893","47203",,"📉 BTC down another 1.2% since the alert at 21:25 UTC, now $47,114
 (-3.8% since the move started at $48,961)
 
 - Sellers outpaced buyers on Hyperliquid by $98.3M since 21:25 UTC
@@ -115,7 +119,7 @@ Today's high: $47,360
 
 Data: Coinalyze
 Information, not advice."
-"2027-01-02 01:33","ETH","update","channel","no","1548.05",,,,"📈 ETH +1.4% in 53 min, now $1,548
+"2027-01-02 01:33","ETH","update","channel","no","1548.05","1544.1",,,"📈 ETH +1.4% in 53 min, now $1,548
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $24.4M in 53 min
