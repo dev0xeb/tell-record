@@ -135,7 +135,7 @@ Move started: $0.003726
 Today's high: $0.003754
 
 Information, not advice."
-"2027-01-01 14:34","PUMP","extra","watchlist","no","0.003769","0.003788","0.003837",,"➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
+"2027-01-01 14:34","PUMP","extra","watchlist","no","0.003769","0.003788","0.003837","0.00351","➕ Beyond today's cap: you chose More, so you also get moves the daily cap held back.
 
 📉 PUMP -3.4% in 48 min, now $0.003769
 
@@ -150,7 +150,7 @@ Today's low: $0.003586
 
 Data: Coinalyze
 Information, not advice."
-"2027-01-01 14:34","ETH","update","channel","yes","1598.55","1613.1","1614.9",,"📉 ETH -1.6% in 48 min, now $1,599
+"2027-01-01 14:34","ETH","update","channel","yes","1598.55","1613.1","1614.9","1510.6","📉 ETH -1.6% in 48 min, now $1,599
 
 WHAT'S HAPPENING
 - Sellers outpaced buyers on Hyperliquid by $13.5M in 48 min
@@ -163,7 +163,7 @@ Today's low: $1,585
 
 Data: Coinalyze
 Information, not advice."
-"2027-01-01 14:34","BTC","update","channel","yes","48769.5","48892","49075",,"📉 BTC -1.6% in 48 min, now $48,770
+"2027-01-01 14:34","BTC","update","channel","yes","48769.5","48892","49075","46766","📉 BTC -1.6% in 48 min, now $48,770
 
 WHAT'S HAPPENING
 - Price fell below today's low ($49,055)
@@ -178,7 +178,7 @@ Today's low: $49,055
 
 Data: Coinalyze
 Information, not advice."
-"2027-01-01 15:00","ETH","followup","channel","no","1615.45","1616.4","1612.6",,"↩️ ETH has given back 65% of its drop ($1,625 → $1,599), now $1,615
+"2027-01-01 15:00","ETH","followup","channel","no","1615.45","1616.4","1612.6","1505.3","↩️ ETH has given back 65% of its drop ($1,625 → $1,599), now $1,615
 
 LEVELS
 Move started: $1,625
@@ -294,5 +294,18 @@ Information, not advice."
 LEVELS
 Move started: $1,540
 Lowest in the move: $1,515
+
+Information, not advice."
+"2027-01-02 14:08","ETH","update","channel","yes","1491.85","1496.3",,,"📉 ETH -2.6% in 40 min, now $1,492
+
+WHAT'S HAPPENING
+- Price fell below today's low ($1,513)
+- Sellers outpaced buyers on Hyperliquid by $21.2M in 40 min
+- Funding on Hyperliquid -0.0021% per hour, the lowest in 7 days (shorts pay longs)
+Price fell; open positions barely changed. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $1,532
+Today's low: $1,513
 
 Information, not advice."
