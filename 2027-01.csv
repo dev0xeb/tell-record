@@ -19,6 +19,24 @@ Information, not advice."
 The move started at $993.44; the price is now above that.
 
 Information, not advice."
+"2027-01-01 05:45","STRK","update","watchlist","no","0.07612","0.07979","0.07843","0.07549","📉 STRK -5.7% in 59 min, now $0.07612
+
+WHAT'S HAPPENING
+- Sellers outpaced buyers on Hyperliquid by $128.3K in 59 min
+Price fell; open positions barely changed. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $0.08068
+Today's low: $0.07561
+
+Information, not advice."
+"2027-01-01 06:23","STRK","followup","watchlist","no","0.07884","0.0789","0.07889","0.0761","↩️ STRK has given back 61% of its drop ($0.08068 → $0.07600), now $0.07884
+
+LEVELS
+Move started: $0.08068
+Lowest in the move: $0.07600
+
+Information, not advice."
 "2027-01-01 14:34","ETH","update","channel","yes","1598.55","1613.1","1614.9",,"📉 ETH -1.6% in 48 min, now $1,599
 
 WHAT'S HAPPENING
@@ -123,7 +141,7 @@ Today's high: $47,360
 
 Data: Coinalyze
 Information, not advice."
-"2027-01-02 01:33","ETH","update","channel","no","1548.05","1544.1",,,"📈 ETH +1.4% in 53 min, now $1,548
+"2027-01-02 01:33","ETH","update","channel","no","1548.05","1544.1","1522.7",,"📈 ETH +1.4% in 53 min, now $1,548
 
 WHAT'S HAPPENING
 - Buyers outpaced sellers on Hyperliquid by $24.4M in 53 min
@@ -142,4 +160,19 @@ LEVELS
 Move started: $1,527
 Highest in the move: $1,552
 
+Information, not advice."
+"2027-01-02 05:27","ETH","update","channel","yes","1514.85",,,,"📉 ETH -1.6% in 60 min, now $1,515
+
+WHAT'S HAPPENING
+- Price fell below today's low ($1,523)
+- Sellers outpaced buyers on Hyperliquid by $16.1M in 60 min
+- Open positions down 0.7% on Hyperliquid during the move, down 2.2% in 1 hour across Bybit, OKX and Hyperliquid (positions closing; can't tell if mostly longs or shorts)
+- About $1.1M of ETH longs were liquidated on Bybit in the last 60 min
+Price and open positions both fell. Sellers outpaced buyers on Hyperliquid.
+
+LEVELS
+Move started: $1,540
+Today's low: $1,523
+
+Data: Coinalyze
 Information, not advice."
